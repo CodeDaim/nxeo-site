@@ -152,6 +152,31 @@ def load_articles(lang):
     for i,a in enumerate(arts): a['svg']=ARTSVG[(len(arts)-1-i)%3]
     return arts
 ARTS={l:load_articles(l) for l in LANGS}
+# ---------- blogs uit het NXEO-platform (site/nxeo/posts, gevuld door tools/nxeo-sync.py), alleen Nederlands ----------
+import nxeo_posts
+def add_nxeo_posts():
+    if 'nl' not in ARTS: return
+    have={a['slug'] for a in ARTS['nl']}; cats={a['category'].lower():a['category'] for a in ARTS['nl']}
+    for p in nxeo_posts.load():
+        if p['slug'] in have: continue
+        y,mo,da=p['date'].split('-')
+        cat=next((cats[t.lower()] for t in p['tags'] if t.lower() in cats),'Uitleg')
+        pic=('<img src="%s/%s/%s" alt="" loading="lazy" decoding="async">'%(nxeo_posts.IMGTOKEN,p['slug'],p['image'])) if p['image'] else ARTSVG[sum(map(ord,p['slug']))%3]
+        ARTS['nl'].append(dict(title=p['title'],description=p['description'],date=p['date'],category=cat,slug=p['slug'],key='art_'+p['slug'].replace('-','_'),
+                               body='',html=p['html'],image=p['image'],published_at=p['published_at'],words=p['words'],mins=max(1,round(p['words']/220)),
+                               nice='%d %s %s'%(int(da),MONTHS['nl'][int(mo)-1],y),svg=pic))
+    ARTS['nl'].sort(key=lambda a:(a['date'],a['slug']),reverse=True)
+add_nxeo_posts()
+def html_body(a):
+    # kant-en-klare html uit NXEO: tussenkoppen krijgen een anker voor de inhoudsopgave
+    toc=[]
+    def h2(m):
+        t=strip_tags(m.group(1)); hid=re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-') or 'deel-%d'%(len(toc)+1)
+        if hid in [i for i,_ in toc]: hid+='-%d'%(len(toc)+1)
+        toc.append((hid,t)); return '<h2 id="%s">%s</h2>'%(hid,m.group(1))
+    body=re.sub(r'<h2>(.*?)</h2>',h2,a['html'],flags=re.S)
+    lead=('<figure class="ar-lead"><img src="%s/%s/%s" alt="" decoding="async"></figure>\n'%(nxeo_posts.IMGTOKEN,a['slug'],a['image'])) if a.get('image') else ''
+    return lead+body,toc
 for l in LANGS:
     for a in ARTS[l]:
         I18N[l]['pages'][a['key']]={'slug':I18N[l]['pages']['blog']['slug']+'/'+a['slug'],'title':a['title']+' | NXEO','description':a['description']}
@@ -189,7 +214,7 @@ def home_blog(lang,body):
     return re.sub(r'<article class="post" data-reveal>.*?</article>',rep,body,flags=re.S)
 def article_body(lang,page):
     t=ATXT[lang]; arts=ARTS[lang]; a=[x for x in arts if x['key']==page][0]
-    body,toc=md(a['body'])
+    body,toc=html_body(a) if a.get('html') else md(a['body'])
     rel=[x for x in arts if x is not a and x['category']==a['category']]+[x for x in arts if x is not a and x['category']!=a['category']]
     more=''.join(card(lang,x) for x in rel[:3])
     tocl=''.join('<li><a href="#%s">%s</a></li>'%(i,html.escape(h)) for i,h in toc)
@@ -197,6 +222,7 @@ def article_body(lang,page):
     cta='<div class="np-cta bl-cta ar-cta"><div><h3>%s</h3><p>%s</p></div><form class="combo audit-combo np-form" data-baseline novalidate>%s<input name="site" type="url" placeholder="%s" required autocomplete="url" aria-label="%s"><button class="btn btn-blue" type="submit">%s <span class="arr">→</span></button></form></div>'%(t['ch'],t['cp'],globe,t['ph'],t['aria'],t['btn'])
     side=('<aside class="ar-side"><nav class="ar-toc" aria-label="%s"><b>%s</b><ol>%s</ol></nav>'
           '<div class="ar-mini"><b>%s</b><p>%s</p><a class="btn btn-blue btn-block" href="#nulmeting" data-link>%s <span class="arr">→</span></a></div></aside>')%(t['toc'],t['toc'],tocl,t['ch'],t['cp'],t['btn'])
+    if not toc: side=re.sub(r'<nav class="ar-toc".*?</nav>','',side,flags=re.S)
     kort=[k.strip() for k in a.get('kort','').split('|') if k.strip()]
     kort_html=('<div class="ar-kort"><b>%s</b><ul>%s</ul></div>'%(t['kort'],''.join('<li>%s</li>'%md_inline(k) for k in kort))) if kort else ''
     return ('<section class="page" id="page-%s">\n<div class="ar-bar" aria-hidden="true"><i></i></div>\n<article class="ar2">\n'
@@ -231,8 +257,8 @@ def howto_schema(lang,page,body):
 
 def article_schema(lang,page):
     a=[x for x in ARTS[lang] if x['key']==page][0]
-    return {"@context":"https://schema.org","@type":"Article","headline":a['title'],"description":a['description'],"datePublished":a['date'],"dateModified":a['date'],"inLanguage":lang,"wordCount":a['words'],
-            "mainEntityOfPage":abs_url(lang,page),"image":DOMAIN+'/assets/img/og.png',"author":ORG_REF,"publisher":{"@type":"Organization","@id":DOMAIN+'/#organization',"name":"NXEO","logo":{"@type":"ImageObject","url":DOMAIN+'/assets/img/nxeo_icon.png'}}}
+    return {"@context":"https://schema.org","@type":"Article","headline":a['title'],"description":a['description'],"datePublished":a.get('published_at',a['date']),"dateModified":a.get('published_at',a['date']),"inLanguage":lang,"wordCount":a['words'],
+            "mainEntityOfPage":abs_url(lang,page),"image":(DOMAIN+'/assets/img/nxeo/%s/%s'%(a['slug'],a['image'])) if a.get('image') else DOMAIN+'/assets/img/og.png',"author":ORG_REF,"publisher":{"@type":"Organization","@id":DOMAIN+'/#organization',"name":"NXEO","logo":{"@type":"ImageObject","url":DOMAIN+'/assets/img/nxeo_icon.png'}}}
 
 def breadcrumb(lang,page):
     t=I18N[lang]
@@ -329,6 +355,7 @@ def build_page(lang,page):
     doc=rewrite_links(doc,lang,d)
     doc=re.sub(r'{{(\w+)}}',lambda m:asset(d,imgfile(m.group(1))),doc)
     assert '{{' not in doc
+    doc=doc.replace(nxeo_posts.IMGTOKEN,'/assets/img/nxeo' if MODE=='prod' else rel(d,'assets/img/nxeo'))
     os.makedirs(OUT+d,exist_ok=True)
     open(OUT+d+'index.html','w').write(doc)
     return doc
@@ -364,6 +391,8 @@ def main():
     js=js.replace("'__FPNOTE__'","document.documentElement.getAttribute('data-i18n-fpnote')").replace("'__PCT__'","document.documentElement.getAttribute('data-i18n-pct')")
     open(OUT+'assets/script.js','w').write(js)
     for f in os.listdir(S+'assets/img'): shutil.copy(S+'assets/img/'+f,OUT+'assets/img/'+f)
+    for a in ARTS.get('nl',[]):   # foto's van de NXEO-blogs
+        if a.get('html') and os.path.isdir(nxeo_posts.IMG+a['slug']): shutil.copytree(nxeo_posts.IMG+a['slug'],OUT+'assets/img/nxeo/'+a['slug'])
     n=0
     for l in LANGS:
         for p in PAGES+[a['key'] for a in ARTS[l]]: build_page(l,p); n+=1

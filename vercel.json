@@ -1,7 +1,6 @@
 {
   "outputDirectory": "site/dist",
   "cleanUrls": true,
-  "trailingSlash": true,
   "headers": [
     {
       "source": "/assets/img/(.*)",
@@ -241,6 +240,11 @@
     {
       "source": "/author/(.*)",
       "destination": "/nl/blog/",
+      "permanent": true
+    },
+    {
+      "source": "/((?!api/)(?:[^/]+/)*[^/.]+)",
+      "destination": "/$1/",
       "permanent": true
     }
   ]

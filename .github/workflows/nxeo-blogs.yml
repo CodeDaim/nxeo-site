@@ -1,0 +1,36 @@
+name: NXEO blogs
+# Haalt elk uur de gepubliceerde blogs op uit het NXEO-platform en zet ze op de site.
+# Alleen als er iets veranderd is volgt er een commit; Vercel zet die vanzelf live.
+on:
+  schedule:
+    - cron: '7 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nxeo-blogs
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Blogs ophalen en site bouwen
+        run: python3 tools/nxeo-sync.py
+      - name: Committen als er iets veranderd is
+        run: |
+          git add -A site/nxeo site/dist
+          if git diff --cached --quiet; then
+            echo "Niets veranderd."
+            exit 0
+          fi
+          git config user.name "nxeo-blogs"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Blogs uit NXEO bijgewerkt"
+          git push origin HEAD:main
