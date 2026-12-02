@@ -5,6 +5,9 @@ on:
   schedule:
     - cron: '7 * * * *'
   workflow_dispatch:
+  push:            # draait ook één keer als dit bestand zelf verandert, zodat een wijziging meteen getest is
+    branches: [main]
+    paths: ['.github/workflows/nxeo-blogs.yml']
 permissions:
   contents: write
 concurrency:
