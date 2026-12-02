@@ -149,7 +149,10 @@ def load_articles(lang):
         words=len(re.findall(r'\w+',body))
         arts.append(dict(meta,slug=slug,key='art_'+meta.get('ref',slug).replace('-','_'),body=body,words=words,mins=max(1,round(words/220)),nice='%d %s %s'%(int(da),MONTHS[lang][int(mo)-1],y)))
     arts.sort(key=lambda a:(a['date'],a['slug']),reverse=True)
-    for i,a in enumerate(arts): a['svg']=ARTSVG[(len(arts)-1-i)%3]
+    for i,a in enumerate(arts):
+        a['svg']=ARTSVG[(len(arts)-1-i)%3]
+        pic='blog_'+a['key'][4:]   # eigen beeld per artikel: assets/img/blog_<slug>.webp (Engels gebruikt dat van het Nederlandse artikel)
+        if os.path.exists(S+'assets/img/'+pic+'.webp'): a['svg']='<img src="{{%s}}" alt="" width="1600" height="900" loading="lazy" decoding="async">'%pic
     return arts
 ARTS={l:load_articles(l) for l in LANGS}
 import kennis

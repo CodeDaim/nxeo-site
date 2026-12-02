@@ -1,0 +1,105 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{margin:0;box-sizing:border-box}
+body{width:1600px;height:900px;overflow:hidden;background:#fff}
+#s{position:relative;width:1600px;height:900px;overflow:hidden;background:linear-gradient(160deg,#F7F8FE 0%,#EEF1FC 45%,#E6EAFB 100%)}
+.l{position:absolute;left:0;top:0;width:1600px;height:900px}
+svg.l{overflow:visible}
+</style>
+<div id="s"></div>
+<script>
+const S=document.getElementById('s');
+const RAD=Math.PI/180, AX=15*RAD, AZ=17*RAD;
+// isometrisch: x loopt naar rechtsonder, z naar rechtsboven, y omhoog
+let O=[800,640];
+const P=(x,y,z)=>[O[0]+x*Math.cos(AX)+z*Math.cos(AZ), O[1]+x*Math.sin(AX)-z*Math.sin(AZ)-y];
+const pts=a=>a.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ');
+const poly=a=>'polygon('+a.map(p=>p[0].toFixed(1)+'px '+p[1].toFixed(1)+'px').join(',')+')';
+let defs='',svgId=0;
+function svg(inner,style=''){const d=document.createElement('div');d.className='l';d.style.cssText=style;d.innerHTML='<svg class="l" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">'+inner+'</svg>';S.appendChild(d);return d}
+function div(style){const d=document.createElement('div');d.className='l';d.style.cssText=style;S.appendChild(d);return d}
+function rpath(a,r){ // afgeronde veelhoek; r mag per hoek
+  const n=a.length;let d='';
+  for(let i=0;i<n;i++){const p0=a[(i+n-1)%n],p1=a[i],p2=a[(i+1)%n];const rr=Array.isArray(r)?r[i]:r;
+    const v1=[p0[0]-p1[0],p0[1]-p1[1]],v2=[p2[0]-p1[0],p2[1]-p1[1]];const l1=Math.hypot(...v1),l2=Math.hypot(...v2);const q=Math.min(rr,l1/2,l2/2);
+    const a1=[p1[0]+v1[0]/l1*q,p1[1]+v1[1]/l1*q],a2=[p1[0]+v2[0]/l2*q,p1[1]+v2[1]/l2*q];
+    d+=(i?'L':'M')+a1[0].toFixed(1)+' '+a1[1].toFixed(1)+'Q'+p1[0].toFixed(1)+' '+p1[1].toFixed(1)+' '+a2[0].toFixed(1)+' '+a2[1].toFixed(1)}
+  return d+'Z'}
+// ---------- onderdelen ----------
+function floor(h){ // vloer: de rand loopt schuin naar rechtsonder, met zachte lichtbanen
+  const k=Math.tan(AX)*0.62, y1=h+1600*k;
+  svg(`<defs><linearGradient id="fl" x1="0" y1="0" x2="0.5" y2="1"><stop offset="0" stop-color="#E7EBFC"/><stop offset="1" stop-color="#D5DDF9"/></linearGradient>
+  <linearGradient id="flt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <filter id="b40" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="20"/></filter></defs>
+  <polygon points="${pts([[0,h],[1600,y1],[1600,900],[0,900]])}" fill="url(#fl)"/>
+  <polygon points="${pts([[0,h],[1600,y1],[1600,y1+90],[0,h+90]])}" fill="url(#flt)" opacity=".55"/>
+  <g filter="url(#b40)"><polygon points="${pts([[0,h+150],[1600,y1+330],[1600,y1+400],[0,h+250]])}" fill="#fff" opacity=".5"/><polygon points="${pts([[0,h+330],[900,900],[620,900],[0,h+400]])}" fill="#fff" opacity=".35"/></g>`);
+}
+function glowS(cx,cy,rx,ry,c='#2F52FF',o=.5,blur=38){div(`width:${rx*2}px;height:${ry*2}px;left:${cx-rx}px;top:${cy-ry}px;border-radius:50%;background:${c};opacity:${o};filter:blur(${blur}px)`)}
+function glow(x,z,rx,ry,c='#2F52FF',o=.5,blur=38){const p=P(x,0,z);div(`width:${rx*2}px;height:${ry*2}px;left:${p[0]-rx}px;top:${p[1]-ry}px;border-radius:50%;background:${c};opacity:${o};filter:blur(${blur}px)`)}
+function shadow(a,o=.16,blur=22,c='#1B2B8A'){svg(`<polygon points="${pts(a)}" fill="${c}"/>`,`opacity:${o};filter:blur(${blur}px)`)}
+function sphere(cx,cy,r,kind='blue'){
+  const g=kind==='blue'?`radial-gradient(circle at 34% 30%,#3D61FF 0%,#0A39FF 38%,#002EFE 60%,#0020D6 86%,#0018B4 100%)`:
+        kind==='white'?`radial-gradient(circle at 34% 28%,#FFFFFF 0%,#F2F5FF 40%,#D5DCF8 80%,#BAC5F0 100%)`:
+        `radial-gradient(circle at 34% 30%,#C9C2FF 0%,#A79CFF 55%,#8E82F0 100%)`;
+  div(`width:${2*r}px;height:${2*r}px;left:${cx-r}px;top:${cy-r}px;border-radius:50%;background:${g};box-shadow:inset -${r*.12}px -${r*.14}px ${r*.4}px rgba(0,10,120,${kind==='blue'?.35:.10})`)}
+function ring(cx,cy,r,c='#fff',w=2.5,a0=0,a1=360,o=1){
+  if(a1-a0>=360){svg(`<circle cx="${cx}" cy="${cy}" r="${r}" fill="none" stroke="${c}" stroke-width="${w}" opacity="${o}"/>`);return}
+  const p=a=>[cx+r*Math.cos(a*RAD),cy+r*Math.sin(a*RAD)];const s=p(a0),e=p(a1);
+  svg(`<path d="M${s[0]} ${s[1]}A${r} ${r} 0 ${a1-a0>180?1:0} 1 ${e[0]} ${e[1]}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" opacity="${o}"/>`)}
+function line(x1,y1,x2,y2,c='#fff',w=2.5,o=1){svg(`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="${w}" stroke-linecap="round" opacity="${o}"/>`)}
+function arch(x,z,w,h,o=.9){ // lichte boog die tegen de achterkant staat, in het voorvlak
+  const a=P(x,0,z),b=P(x+w,0,z);const n=24;let top=[];
+  for(let i=0;i<=n;i++){const t=Math.PI-(i/n)*Math.PI;const lx=x+w/2+Math.cos(t)*w/2, ly=h-w/2+Math.sin(t)*w/2;top.push(P(lx,ly,z))}
+  svg(`<defs><linearGradient id="ar${++svgId}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3F5FF"/><stop offset="1" stop-color="#CBD4FA"/></linearGradient></defs><polygon points="${pts([a,...top,b])}" fill="url(#ar${svgId})" opacity="${o}"/>`)}
+function block(x,z,w,d,h,kind='blue'){ // w langs x, d langs z, h hoog
+  const c=kind==='blue'?{t:['#3355FF','#1F45FF'],f:['#1A40FF','#0A2FF0'],s:['#0A2AD8','#061C9E']}:
+          kind==='white'?{t:['#FFFFFF','#F4F6FF'],f:['#E9EDFD','#D3DBF8'],s:['#CCD5F6','#AEBAEC']}:
+          {t:['#DAD5FF','#C3BBFF'],f:['#B9B0FF','#A79CFF'],s:['#9E93F5','#8478DE']};
+  const A=P(x,0,z),B=P(x+w,0,z),C=P(x+w,0,z+d),At=P(x,h,z),Bt=P(x+w,h,z),Ct=P(x+w,h,z+d),Dt=P(x,h,z+d);
+  const id=++svgId;
+  svg(`<defs><linearGradient id="bt${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${c.t[0]}"/><stop offset="1" stop-color="${c.t[1]}"/></linearGradient>
+  <linearGradient id="bf${id}" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="${c.f[0]}"/><stop offset="1" stop-color="${c.f[1]}"/></linearGradient>
+  <linearGradient id="bs${id}" x1="0" y1="0" x2="1" y2="0.6"><stop offset="0" stop-color="${c.s[0]}"/><stop offset="1" stop-color="${c.s[1]}"/></linearGradient></defs>
+  <polygon points="${pts([At,Bt,B,A])}" fill="url(#bf${id})"/><polygon points="${pts([Bt,Ct,C,B])}" fill="url(#bs${id})"/><polygon points="${pts([At,Dt,Ct,Bt])}" fill="url(#bt${id})"/>
+  <polyline points="${pts([At,Bt,Ct])}" fill="none" stroke="#fff" stroke-opacity="${kind==='blue'?.28:.8}" stroke-width="1.5"/><line x1="${Bt[0]}" y1="${Bt[1]}" x2="${B[0]}" y2="${B[1]}" stroke="#fff" stroke-opacity="${kind==='blue'?.18:.7}" stroke-width="1.5"/>`)}
+function cyl(x,z,r,h,kind='blue'){ // staande cilinder
+  const c=P(x,0,z),t=P(x,h,z),ry=r*0.42;const id=++svgId;
+  const col=kind==='blue'?['#1238F5','#0A2FF0','#061FB0','#3355FF','#2247FF']:['#F1F4FF','#DFE5FB','#B5C0EE','#FFFFFF','#F3F5FF'];
+  svg(`<defs><linearGradient id="cy${id}" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="${col[0]}"/><stop offset=".45" stop-color="${col[1]}"/><stop offset="1" stop-color="${col[2]}"/></linearGradient>
+  <linearGradient id="ct${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${col[3]}"/><stop offset="1" stop-color="${col[4]}"/></linearGradient></defs>
+  <path d="M${c[0]-r} ${t[1]}L${c[0]-r} ${c[1]}A${r} ${ry} 0 0 0 ${c[0]+r} ${c[1]}L${c[0]+r} ${t[1]}Z" fill="url(#cy${id})"/>
+  <ellipse cx="${t[0]}" cy="${t[1]}" rx="${r}" ry="${ry}" fill="url(#ct${id})" stroke="#fff" stroke-opacity="${kind==='blue'?.3:.9}" stroke-width="1.5"/>`)}
+function glass(x,z,w,h,o={}){ // glasplaat in het voorvlak (langs x), staand op de vloer of op hoogte y0
+  const y0=o.y0||0, r=o.r??16, plane=o.plane||'x';
+  const q=(u,v)=>plane==='x'?P(x+u,y0+v,z):P(x,y0+v,z+u);
+  const a=[q(0,h),q(w,h),q(w,0),q(0,0)];
+  const rr=o.bubble?[r*2.2,r*2.2,r*2.2,r*.5]:r;
+  const d=rpath(a,rr);const th=o.th||9; // dikte: smalle rand aan de rechterkant
+  const e=plane==='x'?[P(x+w,y0+h,z),P(x+w,y0+h,z+th),P(x+w,y0,z+th),P(x+w,y0,z)]:[P(x,y0+h,z+w),P(x+th,y0+h,z+w),P(x+th,y0,z+w),P(x,y0,z+w)];
+  const frost=o.frost??.22, blur=o.blur??26;
+  const el=div(`clip-path:path('${d}');backdrop-filter:blur(${blur}px) saturate(1.08) brightness(1.04);-webkit-backdrop-filter:blur(${blur}px);background:linear-gradient(155deg,rgba(255,255,255,${frost+.28}) 0%,rgba(255,255,255,${frost}) 45%,rgba(236,240,255,${frost+.1}) 100%)`);
+  const id=++svgId;
+  svg(`<defs><linearGradient id="ge${id}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#C9D4FF" stop-opacity=".9"/></linearGradient>
+  <filter id="gn${id}"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="${id}"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .5 0"/><feComposite in2="SourceGraphic" operator="in"/></filter></defs>
+  <path d="${d}" fill="#fff" filter="url(#gn${id})" opacity=".22"/>
+  <polygon points="${pts(e)}" fill="#fff" opacity=".7"/>
+  <path d="${d}" fill="none" stroke="url(#ge${id})" stroke-width="2.4"/>`);
+  return el}
+function sph(x,y,z,r,kind){const p=P(x,y+r,z);sphere(p[0],p[1],r,kind)}
+function sh(x,z,w,d,o=.2,len=110){shadow([P(x+w,0,z),P(x+w,0,z+d),P(x+w+len,0,z+d+len*.25),P(x+w+len*1.1,0,z+len*.2),P(x+len*.5,0,z-len*.1),P(x,0,z)],o,22)}
+function shS(x,z,r,o=.22,c='#2F52FF'){const p=P(x+r*.25,0,z-r*.1);glowS(p[0],p[1],r*1.15,r*.3,c,o,r*.22+8)}
+function fcirc(x,z,r,c='#fff',w=2.5,o=.9,fill='none'){let a=[];for(let i=0;i<64;i++){const t=i/64*2*Math.PI;a.push(P(x+Math.cos(t)*r,0,z+Math.sin(t)*r))}svg(`<polygon points="${pts(a)}" fill="${fill}" stroke="${c}" stroke-width="${w}" opacity="${o}"/>`)}
+function bg(h){floor(h??455)}
+// ---------- plaatsen op schermpositie: (sx,sy) is waar iets de vloer raakt ----------
+function F(sx,sy){const a=Math.cos(AX),b=Math.cos(AZ),c=Math.sin(AX),d=-Math.sin(AZ),u=sx-O[0],v=sy-O[1],det=a*d-b*c;return [(u*d-b*v)/det,(a*v-c*u)/det]}
+function lifted(l,fn){const o=O;O=[o[0],o[1]-l];fn();O=o}
+function gl(sx,sy,w,h,o={}){const f=F(sx,sy);return glass(f[0],f[1],w,h,o)}            // linksonder op (sx,sy), loopt naar rechtsonder
+function glz(sx,sy,w,h,o={}){const f=F(sx,sy);return glass(f[0],f[1],w,h,Object.assign({plane:'z'},o))} // linksonder op (sx,sy), loopt naar rechtsboven
+function bk(sx,sy,w,d,h,kind,lift=0){const f=F(sx,sy);if(!lift)sh(f[0]-w,f[1],w,d,kind==='blue'?.2:.13,kind==='blue'?100:70);lifted(lift,()=>block(f[0]-w,f[1],w,d,h,kind))} // voorste hoek op (sx,sy)
+function sp(sx,sy,r,kind,lift=0){if(!lift)glowS(sx+r*.2,sy-2,r*1.1,r*.26,kind==='blue'?'#2F52FF':'#8793D6',kind==='blue'?.34:.16,r*.2+8);sphere(sx,sy-lift-r,r,kind)}
+function cy(sx,sy,r,h,kind,lift=0){const f=F(sx,sy);if(!lift)glowS(sx+r*.3,sy+r*.2,r*1.25,r*.4,kind==='blue'?'#2F52FF':'#8793D6',kind==='blue'?.3:.15,r*.2+8);lifted(lift,()=>cyl(f[0],f[1],r,h,kind))}
+function ar(sx,sy,w,h,o=.85){const f=F(sx,sy);arch(f[0],f[1],w,h,o)}
+function fc(sx,sy,r,c,w,o,fill){const f=F(sx,sy);fcirc(f[0],f[1],r,c,w,o,fill)}
+function grain(){svg(`<filter id="gr"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 .5  0 0 0 0 .55  0 0 0 0 .8  0 0 0 .05 0"/></filter><rect width="1600" height="900" filter="url(#gr)"/>`,'mix-blend-mode:multiply')}
+</script>
