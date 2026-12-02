@@ -76,7 +76,9 @@ FOUNDERS=[("Tim Huijsmans","https://www.linkedin.com/in/tim-huijsmans-88b9761a7/
 ORG_REF={"@type":"Organization","@id":DOMAIN+'/#organization',"name":"NXEO","url":DOMAIN+'/'}
 def org_schema(lang):
     t=I18N[lang]
-    return {"@context":"https://schema.org","@type":"Organization","@id":DOMAIN+'/#organization',"name":"NXEO","url":DOMAIN+'/',
+    return {"@context":"https://schema.org","@type":"Organization","@id":DOMAIN+'/#organization',"name":"NXEO","legalName":"NXEO V.O.F.","url":DOMAIN+'/',
+            "address":{"@type":"PostalAddress","streetAddress":"Middelburgsestraat 35 A","postalCode":"2587 CT","addressLocality":"Den Haag","addressCountry":"NL"},
+            "identifier":{"@type":"PropertyValue","propertyID":"KVK","value":"42237837"},
             "logo":{"@type":"ImageObject","url":DOMAIN+'/assets/img/nxeo_icon.png'},"image":DOMAIN+'/assets/img/og.png',"description":t['org_description'],
             "email":"hello@nxeo.io","foundingDate":"2026","areaServed":[{"@type":"Country","name":"Netherlands"},{"@type":"Country","name":"Belgium"}],
             "knowsAbout":["Generative engine optimization","Search engine optimization","AI visibility","ChatGPT","Gemini","Claude","Perplexity","Google AI Overviews"],
