@@ -2716,3 +2716,15 @@ html.mn-lock,html.mn-lock body{overflow:hidden}
 .gl-term:target{box-shadow:0 0 0 2px var(--blue),var(--sh-soft)}
 .gl-back{margin:clamp(2rem,4vw,3rem) 0 0;text-align:center}
 @media (max-width:760px){.gl-grid{grid-template-columns:1fr;gap:14px}.gl-term{padding:22px}}
+/* blogs uit NXEO: foto's en tabellen in een artikel */
+.bp-pic img,.post .pic img{width:100%;height:100%;object-fit:cover;display:block}
+.ar-body img{max-width:100%;height:auto;display:block;border-radius:20px;margin:1.8em 0}
+.ar-body figure{margin:1.8em 0}
+.ar-body figure img{margin:0}
+.ar-body figcaption{margin-top:.6em;font-size:.92rem;color:var(--body)}
+.ar-body .ar-lead{margin:0 0 2em}
+.ar-body .ar-lead img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:24px}
+.ar-body h4{margin:1.5em 0 .4em;font-size:1.12rem;color:var(--ink)}
+.ar-body table{width:100%;border-collapse:collapse;margin:1.8em 0;font-size:1rem}
+.ar-body th,.ar-body td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(26,35,50,.1);vertical-align:top}
+.ar-body th{color:var(--ink);font-weight:600}
