@@ -178,7 +178,10 @@ def html_body(a):
         t=strip_tags(m.group(1)); hid=re.sub(r'[^a-z0-9]+','-',t.lower()).strip('-') or 'deel-%d'%(len(toc)+1)
         if hid in [i for i,_ in toc]: hid+='-%d'%(len(toc)+1)
         toc.append((hid,t)); return '<h2 id="%s">%s</h2>'%(hid,m.group(1))
-    body=re.sub(r'<h2>(.*?)</h2>',h2,a['html'],flags=re.S)
+    src=a['html']
+    if '<h2' not in src:   # begint de tekst bij h3, schuif de koppen dan een niveau op, zodat de inhoudsopgave werkt
+        src=re.sub(r'<(/?)h3>',r'<\1h2>',src); src=re.sub(r'<(/?)h4>',r'<\1h3>',src)
+    body=re.sub(r'<h2>(.*?)</h2>',h2,src,flags=re.S)
     lead=('<figure class="ar-lead"><img src="%s/%s/%s" alt="" decoding="async"></figure>\n'%(nxeo_posts.IMGTOKEN,a['slug'],a['image'])) if a.get('image') else ''
     return lead+body,toc
 for l in LANGS:
