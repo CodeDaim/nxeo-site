@@ -141,6 +141,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://nxeo.io/nl/team/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://nxeo.io/en/team/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://nxeo.io/nl/werkt-met/</loc>
     <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>

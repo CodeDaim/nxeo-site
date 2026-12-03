@@ -204,6 +204,11 @@
       "slug": "partners",
       "title": "Partner worden | NXEO voor bureaus",
       "description": "Word partner van NXEO. Bied je klanten zichtbaarheid in ChatGPT, Gemini, Perplexity en Google aan. Wij voeren het uit. Meld je bureau aan."
+    },
+    "team": {
+      "slug": "team",
+      "title": "Team | De mensen achter NXEO",
+      "description": "Maak kennis met het team van NXEO: de oprichters die het bouwen en de salespartners die je op weg helpen."
     }
   },
   "breadcrumb_home": "Home"

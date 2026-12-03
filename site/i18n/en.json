@@ -204,6 +204,11 @@
       "slug": "partners",
       "title": "Become a partner | NXEO for agencies",
       "description": "Become an NXEO partner. Offer your clients visibility in ChatGPT, Gemini, Perplexity and Google. We deliver it. Sign up your agency."
+    },
+    "team": {
+      "slug": "team",
+      "title": "Team | The people behind NXEO",
+      "description": "Meet the NXEO team: the founders who build it and the sales partners who help you get started."
     }
   },
   "breadcrumb_home": "Home"
