@@ -371,6 +371,17 @@
   }
   setupReveal();
 
+  // Partner worden: aanmelding van een bureau
+  var pf=document.getElementById('form-partner');
+  if(pf){
+    document.querySelectorAll('[data-pt-go]').forEach(function(b){b.addEventListener('click',function(e){e.preventDefault();pf.scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'});setTimeout(function(){pf.elements.name.focus({preventScroll:true});},reduce?0:500);});});
+    pf.addEventListener('submit',function(e){
+      e.preventDefault();
+      if(!vForm(pf))return;
+      sendLead(pf,'partner',{},function(){var d=document.querySelector('[data-pt-done]');var first=pf.elements.name.value.split(/\s+/)[0];var h=d.querySelector('[data-pt-hello]');h.textContent=h.getAttribute('data-hello')+(first?', '+first:'');pf.hidden=true;d.hidden=false;d.scrollIntoView({behavior:reduce?'auto':'smooth',block:'center'});});
+    });
+  }
+
   // Werken bij: sollicitatie met optioneel cv
   var wf=document.getElementById('form-werken');
   if(wf){

@@ -2480,3 +2480,10 @@ html.mn-lock,html.mn-lock body{overflow:hidden}
 .ar-body table{width:100%;border-collapse:collapse;margin:1.8em 0;font-size:1rem}
 .ar-body th,.ar-body td{text-align:left;padding:12px 14px;border-bottom:1px solid rgba(26,35,50,.1);vertical-align:top}
 .ar-body th{color:var(--ink);font-weight:600}
+.wk-done[hidden],#form-partner[hidden]{display:none}
+#pt-form{scroll-margin-top:90px}
+.pt-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#page-partners .rt{padding:28px}
+.pt-seg{grid-template-columns:repeat(3,1fr)}
+@media (max-width:820px){.pt-grid{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:560px){.pt-seg{grid-template-columns:1fr}}

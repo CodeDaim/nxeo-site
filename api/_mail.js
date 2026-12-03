@@ -24,6 +24,9 @@ const T = {
       sollicitatie: { subject: 'Je bericht aan NXEO is binnen', pre: 'We lezen het en laten snel van ons horen.', bubble: 'Werken bij NXEO?', title: 'Fijn dat je reageert, {name}.', titleNoName: 'Fijn dat je reageert.', lead: 'We hebben je bericht ontvangen. We lezen het rustig en laten snel van ons horen.',
         steps: [['We lezen je bericht', 'En je cv, als je die hebt meegestuurd.'], ['We plannen een kennismaking', 'Een kwartier online, op een moment dat jou past.'], ['We kijken samen of het past', 'Open, van twee kanten.']],
         btn: 'Bekijk de pagina nog eens', url: '/nl/werken-bij/' },
+      partner: { subject: 'Je aanmelding als partner is binnen', pre: 'We nemen contact op om kennis te maken.', bubble: 'Partner worden?', title: 'Fijn dat je je aanmeldt, {name}.', titleNoName: 'Fijn dat je je aanmeldt.', lead: 'We hebben je aanmelding ontvangen. We nemen contact met je op om kennis te maken.',
+        steps: [['We lezen je aanmelding', 'En kijken naar je website.'], ['We plannen een kennismaking', 'Een kwartier online, op een moment dat jou past.'], ['We kijken samen of het past', 'Daarna leggen we de afspraken vast.']],
+        btn: 'Bekijk de pagina nog eens', url: '/nl/partners/' },
     },
   },
   en: {
@@ -46,6 +49,9 @@ const T = {
       sollicitatie: { subject: 'Your message to NXEO has arrived', pre: 'We will read it and get back to you soon.', bubble: 'Working at NXEO?', title: 'Good to hear from you, {name}.', titleNoName: 'Good to hear from you.', lead: 'We have received your message. We will read it properly and get back to you soon.',
         steps: [['We read your message', 'And your CV, if you sent one.'], ['We plan a short introduction', 'Fifteen minutes online, at a time that suits you.'], ['We see together whether it fits', 'Openly, from both sides.']],
         btn: 'View the page again', url: '/en/careers/' },
+      partner: { subject: 'Your partner sign-up has arrived', pre: 'We will get in touch for an introduction.', bubble: 'Becoming a partner?', title: 'Thanks for signing up, {name}.', titleNoName: 'Thanks for signing up.', lead: 'We have received your sign-up. We will get in touch with you for an introduction.',
+        steps: [['We read your sign-up', 'And take a look at your website.'], ['We plan a short introduction', 'Fifteen minutes online, at a time that suits you.'], ['We see together whether it fits', 'After that we put the agreements in writing.']],
+        btn: 'View the page again', url: '/en/partners/' },
     },
   },
 };
@@ -80,16 +86,17 @@ ${summary}
   return { subject: c.subject, html, text };
 }
 // Interne melding naar sales@: zelfde blok, maar kort en zakelijk. Alles wat je nodig hebt om te reageren staat bovenaan.
-const NAMES = { nulmeting: 'Gratis nulmeting', start: 'Start met NXEO', gesprek: 'Gesprek', doorloop: 'Website samen doorlopen', sollicitatie: 'Sollicitatie' };
+const NAMES = { nulmeting: 'Gratis nulmeting', start: 'Start met NXEO', gesprek: 'Gesprek', doorloop: 'Website samen doorlopen', sollicitatie: 'Sollicitatie', partner: 'Partner' };
 const LAB = { name: 'Naam', company: 'Bedrijf', site: 'Website', email: 'E-mail', phone: 'Telefoon', role: 'Functie', cv: 'Cv', pkg: 'Pakket', term: 'Looptijd', price: 'Prijs', comp: 'Concurrenten', lang: 'Taal', page: 'Pagina' };
 function internal(type, f) {
+  const L = type === 'partner' ? Object.assign({}, LAB, { role: 'Soort bureau' }) : LAB;
   const first = esc((f.name || '').trim().split(/\s+/)[0]);
   const bare = (f.site || '').replace(/^https?:\/\//, '').replace(/\/$/, '');
   const href = f.site ? (/^https?:\/\//.test(f.site) ? f.site : 'https://' + f.site) : '';
   const link = (u, t) => `<a href="${esc(u)}" style="color:#002EFE;text-decoration:none;font-weight:600">${esc(t)}</a>`;
   const val = (k) => k === 'email' ? link('mailto:' + f.email, f.email) : k === 'site' ? link(href, bare) : k === 'phone' ? link('tel:' + f.phone.replace(/[^\d+]/g, ''), f.phone) : k === 'lang' ? (f.lang === 'en' ? 'Engels' : 'Nederlands') : esc(f[k]);
   const keys = Object.keys(LAB).filter((k) => f[k]);
-  const rows = keys.map((k, i) => `<tr><td width="110" valign="top" style="padding:11px 0;${i ? 'border-top:1px solid #E6E8EE;' : ''}font:400 14px/1.5 ${FONT};color:#5B6577">${LAB[k]}</td><td valign="top" style="padding:11px 0;${i ? 'border-top:1px solid #E6E8EE;' : ''}font:500 15px/1.5 ${FONT};color:#1A2332;word-break:break-word">${val(k)}</td></tr>`).join('');
+  const rows = keys.map((k, i) => `<tr><td width="110" valign="top" style="padding:11px 0;${i ? 'border-top:1px solid #E6E8EE;' : ''}font:400 14px/1.5 ${FONT};color:#5B6577">${L[k]}</td><td valign="top" style="padding:11px 0;${i ? 'border-top:1px solid #E6E8EE;' : ''}font:500 15px/1.5 ${FONT};color:#1A2332;word-break:break-word">${val(k)}</td></tr>`).join('');
   const msg = f.msg ? `<tr><td class="pad" style="padding:8px 40px 0"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" bgcolor="#F2F3F7" style="border-radius:18px"><tr><td style="padding:18px 22px 4px;font:600 13px/1.4 ${FONT};color:#002EFE">Bericht</td></tr><tr><td style="padding:0 22px 20px;font:400 15px/1.6 ${FONT};color:#1A2332">${esc(f.msg).replace(/\n/g, '<br>')}</td></tr></table></td></tr>` : '';
   const subject = 'Nieuwe aanvraag: ' + (NAMES[type] || type).toLowerCase() + (bare ? ' · ' + bare : '');
   const who = [f.name, f.company].filter(Boolean).map(esc).join(', ');
@@ -109,7 +116,7 @@ ${msg}
 <tr><td class="pad" style="padding:6px 40px 34px;font:400 14px/1.6 ${FONT};color:#5B6577">Een antwoord op deze mail gaat direct naar de aanvrager. De aanvrager krijgt zelf ook een bevestiging.</td></tr>
 </table>
 </td></tr></table></body></html>`;
-  const text = (NAMES[type] || type) + '\n\n' + keys.map((k) => LAB[k] + ': ' + (k === 'lang' ? (f.lang === 'en' ? 'Engels' : 'Nederlands') : f[k])).join('\n') + (f.msg ? '\n\nBericht:\n' + f.msg : '');
+  const text = (NAMES[type] || type) + '\n\n' + keys.map((k) => L[k] + ': ' + (k === 'lang' ? (f.lang === 'en' ? 'Engels' : 'Nederlands') : f[k])).join('\n') + (f.msg ? '\n\nBericht:\n' + f.msg : '');
   return { subject, html, text };
 }
 module.exports = { build, internal };

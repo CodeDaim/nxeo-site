@@ -199,6 +199,11 @@
       "slug": "knowledge-base/glossary",
       "title": "Glossary of AI visibility terms | NXEO",
       "description": "What is GEO, an AI Overview, a crawler or llms.txt? The terms around AI and findability, explained briefly in plain language."
+    },
+    "partners": {
+      "slug": "partners",
+      "title": "Become a partner | NXEO for agencies",
+      "description": "Become an NXEO partner. Offer your clients visibility in ChatGPT, Gemini, Perplexity and Google. We deliver it. Sign up your agency."
     }
   },
   "breadcrumb_home": "Home"

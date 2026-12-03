@@ -7,6 +7,7 @@ const TYPES = {
   gesprek: { nl: 'Nieuwe aanvraag: gesprek', to: 'sales@nxeo.io' },
   doorloop: { nl: 'Nieuwe aanvraag: website samen doorlopen', to: 'sales@nxeo.io' },
   sollicitatie: { nl: 'Sollicitatie via de website', to: 'hello@nxeo.io' },
+  partner: { nl: 'Nieuwe aanmelding: partner', to: 'sales@nxeo.io' },
 };
 const mail = require('./_mail.js');
 const guard = require('./_guard.js');

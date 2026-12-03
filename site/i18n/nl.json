@@ -199,6 +199,11 @@
       "slug": "kennisbank/begrippen",
       "title": "Begrippen over AI zichtbaarheid | NXEO",
       "description": "Wat is GEO, een AI overzicht, een crawler of llms.txt? De begrippen rond AI en vindbaarheid, kort uitgelegd in gewone taal."
+    },
+    "partners": {
+      "slug": "partners",
+      "title": "Partner worden | NXEO voor bureaus",
+      "description": "Word partner van NXEO. Bied je klanten zichtbaarheid in ChatGPT, Gemini, Perplexity en Google aan. Wij voeren het uit. Meld je bureau aan."
     }
   },
   "breadcrumb_home": "Home"
