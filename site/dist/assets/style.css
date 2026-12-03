@@ -2503,9 +2503,6 @@ html.mn-lock,html.mn-lock body{overflow:hidden}
 .tm-btns{display:flex;gap:12px;flex-wrap:wrap}
 @media (max-width:900px){.tm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:560px){.tm-grid{gap:12px}.tm-card{padding:24px 12px 22px}.tm-av{width:76px;height:76px;font-size:1.5rem;border-radius:26px 26px 26px 8px}.tm-join{padding:26px 22px}}
-#page-team .sec{padding-block:clamp(2.6rem,5vw,4.2rem)}
+#page-team .sec{padding-block:clamp(3.4rem,6.5vw,5.8rem)}
 #page-team .sec[style]{padding-top:0!important}
-#page-team .sec-head{gap:.7rem;margin-bottom:clamp(1.5rem,2.6vw,2.1rem)}
-#page-team .tm-hero{padding-bottom:clamp(2.6rem,5vw,4rem)}
-#page-team .tm-hero .hero-stack{gap:1rem}
-#page-team .sec:last-child{padding-bottom:clamp(2.6rem,5vw,4rem)}
+#page-team .sec-head{gap:.9rem;margin-bottom:clamp(2rem,3.4vw,2.8rem)}
