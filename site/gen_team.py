@@ -9,13 +9,13 @@ FOUNDERS=[('Tim Huijsmans','https://www.linkedin.com/in/tim-huijsmans-88b9761a7/
           ('Thimo van Soldt','https://www.linkedin.com/in/thimo-van-soldt-37118b220/','thimo')]
 PARTNERS=[('Thomas Posthuma','',''),('Floor Luth','',''),('Joris van Soldt','',''),('Luc Scholler','','')]
 LI='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.9 8.6H3.8V20h3.1V8.6zM5.4 3.6a1.8 1.8 0 100 3.6 1.8 1.8 0 000-3.6zM20.2 13.5c0-3.1-1.7-5.1-4.4-5.1-1.3 0-2.4.6-3 1.5V8.6H9.8V20h3.1v-6.1c0-1.5.8-2.5 2.1-2.5s2 .9 2 2.5V20h3.1z"/></svg>'
-T={'nl':dict(bub='Wie zit er achter NXEO?',h1='De mensen die je spreekt.',de='Een klein team. Je werkt direct met de mensen die NXEO bouwen en met de salespartners die je op weg helpen.',
+T={'nl':dict(bub='Wie zit er achter NXEO?',h1='De mensen die je spreekt.',de='Een klein team. Je werkt direct met de mensen die NXEO bouwen en met de adviseurs die je op weg helpen.',
              e1='Oprichters',h2a='Zij bouwen NXEO.',pa='In februari 2026 zijn we begonnen met bouwen.',role_f='Oprichter',
-             e2='Salespartners',h2b='Zij helpen je op weg.',pb='Onze salespartners laten je zien of AI jouw bedrijf noemt, en wat NXEO daaraan doet.',role_p='Salespartner',
+             e2='Adviseurs',h2b='Zij helpen je op weg.',pb='Onze adviseurs laten je zien of AI jouw bedrijf noemt, en wat NXEO daaraan doet.',role_p='Adviseur',
              h2c='Zelf bij het team?',pc='We zoeken mensen die ondernemers willen helpen om gevonden te worden in AI.',b1='Werken bij NXEO',b2='Meer over NXEO'),
-   'en':dict(bub='Who is behind NXEO?',h1='The people you talk to.',de='A small team. You work directly with the people who build NXEO and with the sales partners who help you get started.',
+   'en':dict(bub='Who is behind NXEO?',h1='The people you talk to.',de='A small team. You work directly with the people who build NXEO and with the advisers who help you get started.',
              e1='Founders',h2a='They build NXEO.',pa='We started building in February 2026.',role_f='Founder',
-             e2='Sales partners',h2b='They help you get started.',pb='Our sales partners show you whether AI mentions your business, and what NXEO does about it.',role_p='Sales partner',
+             e2='Advisers',h2b='They help you get started.',pb='Our advisers show you whether AI mentions your business, and what NXEO does about it.',role_p='Adviser',
              h2c='Want to join the team?',pc='We are looking for people who want to help business owners get found in AI.',b1='Careers at NXEO',b2='More about NXEO')}
 def ini(n):
     w=n.split(); return (w[0][0]+w[-1][0]).upper()
@@ -57,4 +57,4 @@ def page(t):
 '''.replace('@@F@@',f).replace('@@P@@',''.join(card(*x) for x in PARTNERS))%t
 if __name__=='__main__':
     for l in T: open(S+'content/%s/team.html'%l,'w').write(page(T[l]))
-    print('team: %d oprichters, %d salespartners'%(len(FOUNDERS),len(PARTNERS)))
+    print('team: %d oprichters, %d adviseurs'%(len(FOUNDERS),len(PARTNERS)))
