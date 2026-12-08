@@ -24,6 +24,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Pillow voor lichte foto's
+        run: pip install --quiet pillow==12.3.0
       - name: Blogs ophalen en site bouwen
         run: python3 tools/nxeo-sync.py
       - name: Committen als er iets veranderd is

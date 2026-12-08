@@ -1,10 +1,13 @@
+/* Rethink Sans, zelf gehost: geen omweg langs Google Fonts, dus sneller en zonder dat een bezoeker gegevens naar Google stuurt */
+@font-face{font-family:"Rethink Sans";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/rethink-sans-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Rethink Sans";font-style:normal;font-weight:400 800;font-display:swap;src:url(fonts/rethink-sans-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 /* Layout: a calm off-white page with one accent (electric blue), a floating dark navbar, large rounded dark panels with a soft blue glow, white bordered cards, a 1240px column. Single committed light look with dark bands. */
 :root{
   --bg:#F3F5FC; --paper:#FFFFFF; --ink:#15171F; --ink-2:#2A2D38; --body:#4A4F5C; --muted:#6B7080; --muted-2:#9AA0AE;
   --line:#E2E6F4; --line-2:#CFD5EC;
   --blue:#002EFE; --blue-2:#1A44FF; --blue-soft:#7B90FF; --blue-tint:#E8ECFF; --blue-wash:#F1F3FF; --glow:rgba(0,46,254,.28);
   --dark:#002EFE; --dark-2:rgba(255,255,255,.1); --dark-line:rgba(255,255,255,.22);
-  --green:#1C9E5A; --green-bg:#E3F6EB; --rose:#C0392B; --rose-bg:#FBE4E1; --amber:#8A5A0E; --amber-bg:#F7EAD2;
+  --green:#157A45; --green-bg:#E3F6EB; --rose:#C0392B; --rose-bg:#FBE4E1; --amber:#8A5A0E; --amber-bg:#F7EAD2;
   --display:"Rethink Sans",system-ui,sans-serif; --text:Inter,system-ui,sans-serif;
   --r:20px; --r-lg:28px; --pill:999px; --max:1240px;
   --ease-out:cubic-bezier(0.23,1,0.32,1); --liquid:cubic-bezier(.32,.72,0,1); --ease-in-out:cubic-bezier(0.77,0,0.175,1);
@@ -1064,7 +1067,7 @@ body::before{background:#fff}
 /* ============================================================
    Merkregels uit het invulformulier (13 nov): inkt, kaarten, accent, één letter, glas, carrousel
    ============================================================ */
-:root{--ink:#1A2332;--body:#3F4A5C;--muted:#6F7A8C;--tile:#F7F7F7;--paper:#F7F7F7;--accent:#3B5BFF;--text:"Rethink Sans",system-ui,sans-serif;--display:"Rethink Sans",system-ui,sans-serif}
+:root{--ink:#1A2332;--body:#3F4A5C;--muted:#626D80;--tile:#F7F7F7;--paper:#F7F7F7;--accent:#3B5BFF;--text:"Rethink Sans",system-ui,sans-serif;--display:"Rethink Sans",system-ui,sans-serif}
 body{font-family:var(--text);font-weight:500}
 p,li,dd,td,input,textarea,select,button{font-family:var(--text)}
 b,strong{font-weight:700}
@@ -1529,7 +1532,7 @@ html.at-top .site-header .bar{background-image:none;box-shadow:none;transform:tr
 .bx-cms{margin-top:auto;padding-top:28px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .bx-cms .k{font-size:.85rem;color:rgba(255,255,255,.75);margin-right:4px}
 .bx-cms .m{width:40px;height:40px;border-radius:12px;background:#fff;display:grid;place-items:center;box-shadow:0 8px 18px -8px rgba(0,16,110,.5)}
-.bx-cms .m img{height:20px;width:auto;max-width:24px}
+.bx-cms .m img{height:20px;width:auto;max-width:24px;object-fit:contain}
 .bx-cms .m.wide img{height:11px;max-width:28px}
 .bx-browser{flex:1 1 56%;align-self:center;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 1px 0 #fff inset,0 30px 60px -20px rgba(0,16,110,.55);color:var(--ink)}
 .bx-browser .bar{display:flex;align-items:center;gap:6px;height:44px;padding:0 14px;background:#F2F3F7;border-bottom:1px solid rgba(26,35,50,.06)}
@@ -2656,7 +2659,7 @@ html.at-top .site-header .bar{background-image:none;box-shadow:none;transform:tr
 /* Mobiel menu: rustig. Vier pagina's, één knop. */
 .mobile-nav{background:linear-gradient(160deg,#002EFE 0%,#2F52FF 60%,#4E6BFF 100%);-webkit-backdrop-filter:none;backdrop-filter:none;gap:0;padding:var(--mn-top,22px) var(--mn-x,22px) max(22px,env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain}
 .mobile-nav .top{height:var(--mn-h,34px);flex:none}
-.mobile-nav .mn-logo img{height:var(--mn-logo,22px);display:block}
+.mobile-nav .mn-logo img{height:var(--mn-logo,22px);width:auto;display:block}
 .mobile-nav .close{width:44px;height:44px;margin-right:-10px;display:grid;place-items:center;border-radius:50%;cursor:pointer}
 .mn-main{display:grid;gap:clamp(.2rem,1.2vh,.6rem);margin-top:clamp(28px,7vh,64px)}
 .mn-main a{display:block;padding:.45rem 0;font-family:var(--display);font-weight:700;font-size:clamp(1.9rem,8.6vw,2.35rem);letter-spacing:-.035em;line-height:1.1;color:#fff;opacity:.82}

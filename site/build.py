@@ -302,8 +302,7 @@ def head(lang,page,from_dir,extra_schema):
             '<meta property="og:title" content="%s">\n<meta property="og:description" content="%s">\n<meta property="og:url" content="%s">\n'
             '<meta property="og:image" content="%s/assets/img/og.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta name="twitter:card" content="summary_large_image">\n'
             '<meta name="theme-color" content="#002EFE">\n<meta name="google-site-verification" content="qTfyv3oxuXIxlGUtY8V4SRJZwc1Yp6CsGb1dBl-M5Hg">\n<link rel="icon" href="%s" type="image/png" sizes="192x192">\n'
-            '<link rel="preconnect" href="https://fonts.googleapis.com">\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-            '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&display=swap">\n'
+            '<link rel="preload" href="@@FONT@@" as="font" type="font/woff2" crossorigin>\n'
             '<link rel="stylesheet" href="%s">\n<script>(function(){var h=document.documentElement;addEventListener("pagereveal",function(e){if(e.viewTransition){h.classList.add("vt");e.viewTransition.finished.finally(function(){h.classList.remove("vt")})}else{h.classList.remove("vt")}});addEventListener("pageswap",function(e){if(e.viewTransition)h.classList.add("vt")})})()</script>\n<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":"/assets/*"}}]},"eagerness":"moderate"}]}</script>\n%s</head>\n<body>\n')%(
             lang,html.escape(t['fpnote']),html.escape(t['pct']),html.escape(fit_title(p['title'])),html.escape(fit_desc(p['description'])),abs_url(lang,page),alts,
             t['locale'],html.escape(fit_title(p['title'])),html.escape(fit_desc(p['description'])),abs_url(lang,page),DOMAIN,asset(from_dir,'img/favicon.png'),asset(from_dir,'style.css'),ld)
@@ -364,10 +363,71 @@ def build_page(lang,page):
     doc=rewrite_links(doc,lang,d)
     doc=re.sub(r'{{(\w+)}}',lambda m:asset(d,imgfile(m.group(1))),doc)
     assert '{{' not in doc
+    doc=doc.replace('@@FONT@@',asset(d,'fonts/rethink-sans-latin.woff2'))
+    doc=light_images(doc)
+    doc=heading_order(doc)
+    doc=doc.replace('class="btn btn-sm ftab" type="button" data-bcat','class="btn btn-sm ftab" type="button" role="tab" data-bcat')
     doc=doc.replace(nxeo_posts.IMGTOKEN,'/assets/img/nxeo' if MODE=='prod' else rel(d,'assets/img/nxeo'))
     os.makedirs(OUT+d,exist_ok=True)
     open(OUT+d+'index.html','w').write(doc)
     return doc
+
+# Afbeeldingen: de lichte webp gebruiken als die er is, en altijd breedte en hoogte meegeven zodat de pagina niet verspringt.
+# De maten en de webp-bestanden komen uit tools/optimaliseer-beelden.py.
+try: IMG_SIZES=json.load(open(S+'assets/img/maten.json'))
+except OSError: IMG_SIZES={}
+def light_images(doc):
+    def one(m):
+        tag=m.group(0); sm=re.search(r'\ssrc="([^"]*?/assets/img/|(?:\.\./)*assets/img/)([\w\-]+)\.(png|jpe?g|webp)"',tag)
+        if not sm: return tag
+        base=sm.group(2)
+        if sm.group(3)!='webp' and os.path.exists(S+'assets/img/'+base+'.webp'):
+            tag=tag.replace(sm.group(0),' src="%s%s.webp"'%(sm.group(1),base))
+        if base in IMG_SIZES and not re.search(r'\swidth=',tag) and not re.search(r'\sheight=',tag):
+            tag=tag[:-1].rstrip('/').rstrip()+' width="%d" height="%d">'%tuple(IMG_SIZES[base])
+        return tag
+    doc=re.sub(r'<img\b[^>]*>',one,doc)
+    def nx(m):   # foto's uit het NXEO-platform: de lichte versie die de sync ernaast heeft gezet
+        tag=m.group(0); sm=re.search(re.escape(nxeo_posts.IMGTOKEN)+r'/([\w\-]+)/([\w\-]+)\.(\w+)"',tag)
+        if not sm: return tag
+        try: lw=[f for f in os.listdir(nxeo_posts.IMG+sm.group(1)) if re.match(re.escape(sm.group(2))+r'-\d+x\d+\.webp$',f)]
+        except OSError: lw=[]
+        if not lw: return tag
+        lw.sort(key=lambda f:int(re.search(r'-(\d+)x',f).group(1)))
+        w,h=re.search(r'-(\d+)x(\d+)\.webp$',lw[-1]).groups()
+        u=lambda f:'%s/%s/%s'%(nxeo_posts.IMGTOKEN,sm.group(1),f)
+        tag=tag.replace(sm.group(0),'%s"'%u(lw[-1]))
+        if len(lw)>1: tag=tag[:-1]+' srcset="%s" sizes="(max-width: 900px) 100vw, 860px">'%', '.join('%s %sw'%(u(f),re.search(r'-(\d+)x',f).group(1)) for f in lw)
+        if not re.search(r'\swidth=',tag): tag=tag[:-1].rstrip('/').rstrip()+' width="%s" height="%s">'%(w,h)
+        return tag
+    doc=re.sub(r'<img\b[^>]*>',nx,doc)
+    # alles na de eerste tussenkop laadt pas als de bezoeker erbij in de buurt komt; het eerste scherm laadt meteen
+    m0=doc.find('<main>'); h2=doc.find('<h2',m0)
+    cut=h2 if m0>=0 and h2>=0 else -1
+    if cut<0: return doc
+    lazy=lambda m: m.group(0) if re.search(r'\sloading=',m.group(0)) else m.group(0)[:-1]+' loading="lazy" decoding="async">'
+    return doc[:cut]+re.sub(r'<img\b[^>]*>',lazy,doc[cut:])
+
+# Koppen: schermlezers en zoekmachines verwachten dat niveaus niet overslaan (na een h2 komt een h3, geen h4).
+# Een kop die een niveau overslaat krijgt hier het juiste niveau en houdt via data-as zijn oude uiterlijk.
+def heading_order(doc):
+    stack=[]
+    def one(m):
+        L=int(m.group(1))
+        while stack and stack[-1][0]>=L: stack.pop()
+        new=min(L,stack[-1][1]+1) if stack else L
+        stack.append((L,new))
+        if new==L: return m.group(0)
+        return '<h%d data-as="h%d"%s>%s</h%d>'%(new,L,m.group(2),m.group(3),new)
+    return re.sub(r'<h([1-6])\b([^>]*)>(.*?)</h\1>',one,doc,flags=re.S)
+# De stijlen volgen het uiterlijk, niet het niveau: een regel voor h4 geldt ook voor een kop met data-as="h4",
+# en niet voor een h4 die er als een andere kop uit moet zien. De zwaarte van de regel blijft gelijk.
+def heading_css(css):
+    def pre(m):
+        if m.group(1).lstrip().startswith('@'): return m.group(0)
+        return re.sub(r'(?<![\w\-#.\"\'%:\[=])h([1-6])(?![\w\-])',lambda t:':is(h%s:not(:where([data-as])),:where([data-as="h%s"]))'%(t.group(1),t.group(1)),m.group(1))+'{'
+    css=re.sub(r'([^{}]*)\{',pre,css)
+    return ':where([data-as="h2"]){font-size:1.5em}:where([data-as="h3"]){font-size:1.17em}:where([data-as="h4"]){font-size:1em}:where([data-as="h5"]){font-size:.83em}:where([data-as="h6"]){font-size:.67em}\n'+css
 
 def root_redirect():
     alts=''.join('<link rel="alternate" hreflang="%s" href="%s">\n'%(l,abs_url(l,'home')) for l in LANGS)
@@ -395,11 +455,13 @@ def main():
     os.makedirs(OUT+'assets/img',exist_ok=True)
     css=open(S+'assets/style.css').read()
     css=re.sub(r'/\*.*?\*/','',css,flags=re.S); css=re.sub(r'\n\s*','\n',css); css=re.sub(r'[ \t]{2,}',' ',css); css=re.sub(r'\n+','\n',css)
+    css=heading_css(css)
     open(OUT+'assets/style.css','w').write(css)
     js=open(S+'assets/script.js').read()
     js=js.replace("'__FPNOTE__'","document.documentElement.getAttribute('data-i18n-fpnote')").replace("'__PCT__'","document.documentElement.getAttribute('data-i18n-pct')")
     open(OUT+'assets/script.js','w').write(js)
     for f in os.listdir(S+'assets/img'): shutil.copy(S+'assets/img/'+f,OUT+'assets/img/'+f)
+    shutil.copytree(S+'assets/fonts',OUT+'assets/fonts')
     for a in ARTS.get('nl',[]):   # foto's van de NXEO-blogs
         if a.get('html') and os.path.isdir(nxeo_posts.IMG+a['slug']): shutil.copytree(nxeo_posts.IMG+a['slug'],OUT+'assets/img/nxeo/'+a['slug'])
     n=0

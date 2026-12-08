@@ -42,6 +42,22 @@ def fetch_image(url,store):
     store[name]=data
     return name
 
+def light(name,blob,maxw=1600):
+    """maakt van een foto een lichte webp van hooguit maxw breed; de maat staat in de naam (stam-BREEDTExHOOGTE.webp),
+    zodat de bouw breedte en hoogte kan meegeven zonder de foto te openen. Zonder Pillow of bij een fout: None."""
+    try:
+        import io
+        from PIL import Image
+        im=Image.open(io.BytesIO(blob))
+        if getattr(im,'is_animated',False): return None
+        im=im.convert('RGBA' if im.mode in ('RGBA','LA','P') else 'RGB')
+        if im.width>maxw: im=im.resize((maxw,max(1,round(im.height*maxw/im.width))),Image.LANCZOS)
+        out=io.BytesIO(); im.save(out,'WEBP',quality=82,method=6)
+        if out.tell()>=len(blob): return None
+        return '%s-%dx%d.webp'%(name.rsplit('.',1)[0],im.width,im.height),out.getvalue()
+    except Exception as e:
+        print('   geen lichte versie (%s): %s'%(type(e).__name__,name)); return None
+
 def prepare(post):
     """maakt van een artikel uit de bron het json-bestand en de set foto's voor de site"""
     slug=post.get('slug') or ''
@@ -93,6 +109,10 @@ def main():
         data,imgs=prepare(post)
         files['site/nxeo/posts/%s.json'%slug]=(json.dumps(data,ensure_ascii=False,indent=1,sort_keys=True)+'\n').encode('utf8')
         for name,blob in imgs.items(): files['site/nxeo/img/%s/%s'%(slug,name)]=blob
+        for name,blob in imgs.items():
+            for maxw in (1600,800):   # lichte versies voor op de pagina (groot en voor telefoons); het origineel blijft voor zoekmachines en deelkaarten
+                lw=light(name,blob,maxw)
+                if lw: files['site/nxeo/img/%s/%s'%(slug,lw[0])]=lw[1]
     after={k:hashlib.sha1(v).hexdigest() for k,v in files.items()}
     new=[k for k in after if k not in before]; gone=[k for k in before if k not in after]; changed=[k for k in after if k in before and before[k]!=after[k]]
     print('bron: %d artikelen | nieuw %d, gewijzigd %d, verwijderd %d bestanden'%(len(want),len(new),len(changed),len(gone)))
