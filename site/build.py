@@ -80,7 +80,7 @@ def org_schema(lang):
             "address":{"@type":"PostalAddress","streetAddress":"Middelburgsestraat 35 A","postalCode":"2587 CT","addressLocality":"Den Haag","addressCountry":"NL"},
             "identifier":{"@type":"PropertyValue","propertyID":"KVK","value":"42237837"},
             "logo":{"@type":"ImageObject","url":DOMAIN+'/assets/img/nxeo_icon.png'},"image":DOMAIN+'/assets/img/og.png',"description":t['org_description'],
-            "email":"hello@nxeo.io","foundingDate":"2026","areaServed":[{"@type":"Country","name":"Netherlands"},{"@type":"Country","name":"Belgium"}],
+            "email":"hello@nxeo.io","contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"sales@nxeo.io","availableLanguage":["nl","en"],"areaServed":["NL","BE"]},{"@type":"ContactPoint","contactType":"customer support","email":"hello@nxeo.io","availableLanguage":["nl","en"]}],"foundingDate":"2026","areaServed":[{"@type":"Country","name":"Netherlands"},{"@type":"Country","name":"Belgium"}],
             "knowsAbout":["Generative engine optimization","Search engine optimization","AI visibility","ChatGPT","Gemini","Claude","Perplexity","Google AI Overviews"],
             "founder":[{"@type":"Person","name":n,"jobTitle":"Founder","sameAs":[u],"worksFor":{"@id":DOMAIN+'/#organization'}} for n,u in FOUNDERS],
             "contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"sales@nxeo.io","availableLanguage":["Dutch","English"]},
@@ -159,7 +159,7 @@ def load_articles(lang):
 ARTS={l:load_articles(l) for l in LANGS}
 import kennis
 # ---------- blogs uit het NXEO-platform (site/nxeo/posts, gevuld door tools/nxeo-sync.py), alleen Nederlands ----------
-import nxeo_posts
+import nxeo_posts, agents
 def add_nxeo_posts():
     if 'nl' not in ARTS: return
     have={a['slug'] for a in ARTS['nl']}; cats={a['category'].lower():a['category'] for a in ARTS['nl']}
@@ -471,6 +471,11 @@ def main():
         open(OUT+'index.html','w').write(root_redirect())
         open(OUT+'sitemap.xml','w').write(sitemap())
         open(OUT+'robots.txt','w').write('User-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n'%DOMAIN)
+        # voor AI agents: Markdown naast elke pagina, llms.txt en de middleware die Markdown uitlevert
+        md_paths=agents.write_markdown(OUT)
+        opt=[(l,k,I18N[l]['pages'][k]['title'].split('|')[0].strip()) for l in ('en','nl') for k in ('koppelingen','branches','kennisbank','begrippen','blog','partners','werken','privacy')]
+        open(OUT+'llms.txt','w').write(agents.llms_txt(I18N,lambda l,p:abs_url(l,p),opt,{l:[dict(key=a['key'],title=a['title']) for a in ARTS[l]] for l in ('en','nl')}))
+        open(S+'../middleware.js','w').write(agents.middleware_js(md_paths,LANGS))
         # a simple 404 in the default language, pointing home
         nf=build_page(DEFAULT,'home')
         open(OUT+'404.html','w').write(nf.replace('<main>','<main>\n<div class="wrap" style="padding:3rem 0 0"><p class="eyebrow">404</p><h1 style="font-size:2rem">Deze pagina bestaat niet (meer).</h1><p class="lead">Hieronder gewoon de homepage.</p></div>',1).replace('<link rel="canonical"','<meta name="robots" content="noindex">\n<link rel="canonical"',1))
