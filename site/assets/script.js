@@ -1,4 +1,17 @@
 (function(){
+  // Herkomst van een aanvraag: bij binnenkomst onthouden we, alleen voor dit bezoek, de verwijzende site,
+  // de eerste pagina en een eventuele campagnecode. Dit gaat mee in de mail van een formulier, verder nergens heen.
+  var src={};
+  try{
+    var sv=sessionStorage.getItem('nxeo-src');
+    if(sv){src=JSON.parse(sv)||{};}
+    else{
+      var rf='';try{var ru=new URL(document.referrer);if(!/(^|\.)nxeo\.io$/.test(ru.hostname)&&!/vercel\.app$/.test(ru.hostname))rf=ru.hostname.replace(/^www\./,'');}catch(e){}
+      var qp=new URLSearchParams(location.search),ut=['utm_source','utm_medium','utm_campaign'].map(function(k){return (qp.get(k)||'').slice(0,60);}).filter(Boolean).join(' / ');
+      src={ref:rf,land:location.pathname.slice(0,200),utm:ut};
+      sessionStorage.setItem('nxeo-src',JSON.stringify(src));
+    }
+  }catch(e){}
   // a fresh page starts at the top; back and forward keep their place
   try{var nav=performance.getEntriesByType('navigation')[0];if(nav&&nav.type==='navigate'&&!location.hash){window.scrollTo(0,0);}}catch(e){}
   var mnav=document.getElementById('mnav');
@@ -146,12 +159,13 @@
 
   // Field messages in our own words and style, instead of the browser's
   var NL=document.documentElement.lang==='nl';
-  var VMSG=NL?{name:'Vul je naam in.',company:'Vul je bedrijfsnaam in.',site:'Vul je website in.',siteBad:'Dit lijkt geen website. Probeer bijvoorbeeld jouwwebsite.nl.',email:'Vul je e-mailadres in.',emailBad:'Dit e-mailadres klopt niet helemaal.',any:'Vul dit veld in.'}
-    :{name:'Enter your name.',company:'Enter your company name.',site:'Enter your website.',siteBad:'This does not look like a website. Try yourwebsite.com.',email:'Enter your email address.',emailBad:'This email address is not quite right.',any:'Fill in this field.'};
+  var VMSG=NL?{name:'Vul je naam in.',company:'Vul je bedrijfsnaam in.',site:'Vul je website in.',siteBad:'Dit lijkt geen website. Probeer bijvoorbeeld jouwwebsite.nl.',email:'Vul je e-mailadres in.',emailBad:'Dit e-mailadres klopt niet helemaal.',phone:'Vul je telefoonnummer in.',phoneBad:'Dit telefoonnummer klopt niet helemaal.',any:'Vul dit veld in.'}
+    :{name:'Enter your name.',company:'Enter your company name.',site:'Enter your website.',siteBad:'This does not look like a website. Try yourwebsite.com.',email:'Enter your email address.',emailBad:'This email address is not quite right.',phone:'Enter your phone number.',phoneBad:'This phone number is not quite right.',any:'Fill in this field.'};
   function vMsg(f){var v=f.value.trim(),n=f.name;
     if(!v)return f.required?(VMSG[n]||VMSG.any):'';
     if(n==='site'&&!/^(https?:\/\/)?[^\s.\/]+(\.[^\s.\/]+)+(\/\S*)?$/i.test(v))return VMSG.siteBad;
     if(n==='email'&&!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v))return VMSG.emailBad;
+    if(n==='phone'&&(!/^[\d\s()+.\/-]+$/.test(v)||v.replace(/\D/g,'').length<8||v.replace(/\D/g,'').length>15))return VMSG.phoneBad;
     return '';}
   function vBox(f){return f.closest('.combo')||f.parentNode;}
   function vClear(f){var b=vBox(f);b.classList.remove('is-err');f.removeAttribute('aria-invalid');var e=b.classList.contains('combo')?b.nextElementSibling:b.querySelector('.f-err');if(e&&e.classList.contains('f-err'))e.remove();}
@@ -186,6 +200,7 @@
     var data={type:type,lang:(document.documentElement.lang||'nl').slice(0,2),page:location.pathname};
     Array.prototype.forEach.call(form.elements,function(el){if(!el.name||el.type==='submit'||el.type==='file')return;if((el.type==='radio'||el.type==='checkbox')&&!el.checked)return;data[el.name]=el.value;});
     for(var k in extra){data[k]=extra[k];}
+    data.ref=src.ref||'';data.land=src.land||'';data.utm=src.utm||'';
     if(btn){btn.disabled=true;btn.classList.add('is-busy');}
     var fail=function(){
       if(btn){btn.disabled=false;btn.classList.remove('is-busy');}
@@ -195,7 +210,7 @@
     };
     guardFor(data.email||'').then(function(g){if(g)data.g=g;return fetch('/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});})
       .then(function(r){return r.ok?r.json():Promise.reject();})
-      .then(function(j){if(!j||!j.ok)return Promise.reject();if(btn){btn.disabled=false;btn.classList.remove('is-busy');}try{if(window.gtag&&type!=='sollicitatie')gtag('event','generate_lead',{form_type:type});}catch(e){}done();})
+      .then(function(j){if(!j||!j.ok)return Promise.reject();if(btn){btn.disabled=false;btn.classList.remove('is-busy');}try{if(window.gtag&&type!=='sollicitatie')gtag('event','generate_lead',{form_type:type,form_page:data.page});}catch(e){}done();})
       .catch(fail);
   }
 

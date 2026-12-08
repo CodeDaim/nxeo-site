@@ -87,7 +87,7 @@ ${summary}
 }
 // Interne melding naar sales@: zelfde blok, maar kort en zakelijk. Alles wat je nodig hebt om te reageren staat bovenaan.
 const NAMES = { nulmeting: 'Gratis nulmeting', start: 'Start met NXEO', gesprek: 'Gesprek', doorloop: 'Website samen doorlopen', sollicitatie: 'Sollicitatie', partner: 'Partner' };
-const LAB = { name: 'Naam', company: 'Bedrijf', site: 'Website', email: 'E-mail', phone: 'Telefoon', role: 'Functie', cv: 'Cv', pkg: 'Pakket', term: 'Looptijd', price: 'Prijs', comp: 'Concurrenten', lang: 'Taal', page: 'Pagina' };
+const LAB = { name: 'Naam', company: 'Bedrijf', site: 'Website', email: 'E-mail', phone: 'Telefoon', role: 'Functie', cv: 'Cv', pkg: 'Pakket', term: 'Looptijd', price: 'Prijs', comp: 'Concurrenten', lang: 'Taal', page: 'Pagina', land: 'Binnengekomen op', ref: 'Kwam via', utm: 'Campagne' };
 function internal(type, f) {
   const L = type === 'partner' ? Object.assign({}, LAB, { role: 'Soort bureau' }) : LAB;
   const first = esc((f.name || '').trim().split(/\s+/)[0]);

@@ -51,6 +51,10 @@ module.exports = async (req, res) => {
   const lang = b.lang === 'en' ? 'en' : 'nl';
   const f = { name: clean(b.name, 120), company: clean(b.company, 160), site: clean(b.site, 300), email, phone: clean(b.phone, 60), pkg: clean(b.pkg, 60), term: clean(b.term, 60), price: clean(b.price, 60), msg: clean(b.msg, 3000), comp: [b.comp1, b.comp2, b.comp3].map((v) => clean(v, 160)).filter(Boolean).join(', '), lang, page: clean(b.page, 300) };
   f.role = clean(b.role, 60);
+  // Herkomst: verwijzende site, eerste pagina van het bezoek en campagnecode. Alleen letters, cijfers en gewone leestekens.
+  const src = (v, max) => clean(v, max).replace(/[^\w .:\/\-]/g, '');
+  f.ref = src(b.ref, 120) || (f.page ? 'Rechtstreeks of onbekend' : ''); f.land = src(b.land, 200); f.utm = src(b.utm, 200);
+  if (f.land === f.page) f.land = '';
   const why = guard.check(req, b, email);
   if (why) { console.warn('guard ' + why); return res.status(400).json({ ok: false, error: 'guard' }); }
   if (guard.looksLikeSpam(f)) { console.warn('guard content'); return res.status(400).json({ ok: false, error: 'guard' }); }
