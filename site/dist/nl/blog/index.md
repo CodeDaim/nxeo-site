@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 2 dec 2026 8 min *Nieuwste*
+**Uitleg** 9 dec 2026 6 min *Nieuwste*
+
+## [AI zichtbaarheid verbeteren: vier lessen uit de praktijk](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
+
+AI zichtbaarheid verbeteren vraagt meer dan een technisch perfecte site. Vier lessen over hoe ChatGPT en Perplexity bronnen kiezen en hoe je dat meet.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
+
+**Uitleg** 2 dec 2026 8 min
 
 ## [AI zichtbaarheid audit aanvragen: wat je er echt aan hebt](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/)
 

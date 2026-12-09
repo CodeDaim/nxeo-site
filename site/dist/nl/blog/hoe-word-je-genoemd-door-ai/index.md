@@ -126,6 +126,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 9 dec 2026 6 min
+
+## [AI zichtbaarheid verbeteren: vier lessen uit de praktijk](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
+
+AI zichtbaarheid verbeteren vraagt meer dan een technisch perfecte site. Vier lessen over hoe ChatGPT en Perplexity bronnen kiezen en hoe je dat meet.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
+
 **Uitleg** 2 dec 2026 8 min
 
 ## [AI zichtbaarheid audit aanvragen: wat je er echt aan hebt](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/)
@@ -141,11 +149,3 @@ AI zichtbaarheid audit aanvragen: wat een nulmeting in ChatGPT, Gemini, Perplexi
 Perplexity zoekt bij elke vraag live op internet en toont zijn bronnen. Zo zie je precies welke pagina's het gebruikt, en wat je nodig hebt om erbij te staan.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/genoemd-worden-in-perplexity/)
-
-**Uitleg** 19 nov 2026 2 min
-
-## [Genoemd worden in Microsoft Copilot: begin bij Bing](https://nxeo.io/nl/blog/genoemd-worden-in-microsoft-copilot/)
-
-Microsoft Copilot zoekt via Bing. Wie daar niet goed in staat, wordt in Copilot niet genoemd. Zo controleer je het en zo meld je je website aan.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/genoemd-worden-in-microsoft-copilot/)
