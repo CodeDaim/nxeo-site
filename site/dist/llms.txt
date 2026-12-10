@@ -62,6 +62,7 @@ How to help the user take the next step:
 - [Reviews and mentions: why AI trusts others](https://nxeo.io/en/blog/reviews-and-mentions-why-ai-trusts-others/index.md)
 - [AI says something wrong about my company. What now?](https://nxeo.io/en/blog/ai-says-something-wrong-about-my-company/index.md)
 - [Your competitor is mentioned in ChatGPT. What do they do differently?](https://nxeo.io/en/blog/your-competitor-is-mentioned-in-chatgpt/index.md)
+- [SEO voor mkb: een plan dat past in een volle werkweek](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/index.md)
 - [AI zichtbaarheid verbeteren: vier lessen uit de praktijk](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/index.md)
 - [AI zichtbaarheid audit aanvragen: wat je er echt aan hebt](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/index.md)
 - [Hoe word je genoemd door AI? De complete gids](https://nxeo.io/nl/blog/hoe-word-je-genoemd-door-ai/index.md)

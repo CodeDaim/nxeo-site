@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 9 dec 2026 6 min *Nieuwste*
+**Uitleg** 10 dec 2026 5 min *Nieuwste*
+
+## [SEO voor mkb: een plan dat past in een volle werkweek](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
+
+SEO voor mkb zonder eindeloze blogs: een plan per maand, eerlijke verwachtingen en meten op aanvragen in plaats van alleen posities.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
+
+**Uitleg** 9 dec 2026 6 min
 
 ## [AI zichtbaarheid verbeteren: vier lessen uit de praktijk](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
 

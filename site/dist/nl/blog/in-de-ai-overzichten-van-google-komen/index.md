@@ -167,6 +167,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 10 dec 2026 5 min
+
+## [SEO voor mkb: een plan dat past in een volle werkweek](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
+
+SEO voor mkb zonder eindeloze blogs: een plan per maand, eerlijke verwachtingen en meten op aanvragen in plaats van alleen posities.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
+
 **Uitleg** 9 dec 2026 6 min
 
 ## [AI zichtbaarheid verbeteren: vier lessen uit de praktijk](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
@@ -182,11 +190,3 @@ AI zichtbaarheid verbeteren vraagt meer dan een technisch perfecte site. Vier le
 AI zichtbaarheid audit aanvragen: wat een nulmeting in ChatGPT, Gemini, Perplexity en Google oplevert, en waarom losse blogs iets anders zijn.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/)
-
-**Uitleg** 21 nov 2026 4 min
-
-## [Hoe word je genoemd door AI? De complete gids](https://nxeo.io/nl/blog/hoe-word-je-genoemd-door-ai/)
-
-Hoe word je genoemd door AI zoals ChatGPT, Gemini en Claude? In zeven stappen, van meten tot bijhouden. Zonder trucs, met links naar de uitleg per onderdeel.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/hoe-word-je-genoemd-door-ai/)
