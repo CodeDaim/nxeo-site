@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 10 dec 2026 5 min *Nieuwste*
+**Uitleg** 11 dec 2026 5 min *Nieuwste*
+
+## [Gevonden worden in ChatGPT: wanneer loont het echt?](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-wanneer-loont-het/)
+
+Gevonden worden in ChatGPT: een eerlijke afweging. Wanneer het loont voor je mkb-bedrijf, wanneer niet, en waarom losse blogs zelden genoeg zijn.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-wanneer-loont-het/)
+
+**Uitleg** 10 dec 2026 5 min
 
 ## [SEO voor mkb: een plan dat past in een volle werkweek](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
 

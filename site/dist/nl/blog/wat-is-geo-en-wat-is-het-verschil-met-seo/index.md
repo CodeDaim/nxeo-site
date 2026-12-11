@@ -159,6 +159,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 11 dec 2026 5 min
+
+## [Gevonden worden in ChatGPT: wanneer loont het echt?](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-wanneer-loont-het/)
+
+Gevonden worden in ChatGPT: een eerlijke afweging. Wanneer het loont voor je mkb-bedrijf, wanneer niet, en waarom losse blogs zelden genoeg zijn.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-wanneer-loont-het/)
+
 **Uitleg** 10 dec 2026 5 min
 
 ## [SEO voor mkb: een plan dat past in een volle werkweek](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
@@ -174,11 +182,3 @@ SEO voor mkb zonder eindeloze blogs: een plan per maand, eerlijke verwachtingen 
 AI zichtbaarheid verbeteren vraagt meer dan een technisch perfecte site. Vier lessen over hoe ChatGPT en Perplexity bronnen kiezen en hoe je dat meet.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
-
-**Uitleg** 2 dec 2026 8 min
-
-## [AI zichtbaarheid audit aanvragen: wat je er echt aan hebt](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/)
-
-AI zichtbaarheid audit aanvragen: wat een nulmeting in ChatGPT, Gemini, Perplexity en Google oplevert, en waarom losse blogs iets anders zijn.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/)
