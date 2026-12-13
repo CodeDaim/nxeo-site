@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 11 dec 2026 5 min *Nieuwste*
+**Uitleg** 13 dec 2026 5 min *Nieuwste*
+
+## [Meer klanten via Google: drie routes, één meetplan](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
+
+Meer klanten via Google? Vergelijk SEO, Google Ads en je Bedrijfsprofiel, meet wat echt klanten oplevert en werk met een helder 90-dagenplan.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
+
+**Uitleg** 11 dec 2026 5 min
 
 ## [Gevonden worden in ChatGPT: wanneer loont het echt?](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-wanneer-loont-het/)
 

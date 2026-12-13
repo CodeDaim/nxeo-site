@@ -96,6 +96,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 13 dec 2026 5 min
+
+## [Meer klanten via Google: drie routes, één meetplan](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
+
+Meer klanten via Google? Vergelijk SEO, Google Ads en je Bedrijfsprofiel, meet wat echt klanten oplevert en werk met een helder 90-dagenplan.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
+
 **Uitleg** 10 dec 2026 5 min
 
 ## [SEO voor mkb: een plan dat past in een volle werkweek](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
@@ -111,11 +119,3 @@ SEO voor mkb zonder eindeloze blogs: een plan per maand, eerlijke verwachtingen 
 AI zichtbaarheid verbeteren vraagt meer dan een technisch perfecte site. Vier lessen over hoe ChatGPT en Perplexity bronnen kiezen en hoe je dat meet.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-lessen-uit-de-praktijk/)
-
-**Uitleg** 2 dec 2026 8 min
-
-## [AI zichtbaarheid audit aanvragen: wat je er echt aan hebt](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/)
-
-AI zichtbaarheid audit aanvragen: wat een nulmeting in ChatGPT, Gemini, Perplexity en Google oplevert, en waarom losse blogs iets anders zijn.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-audit-aanvragen/)
