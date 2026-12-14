@@ -167,6 +167,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 14 dec 2026 5 min
+
+## [Contentmarketing voor het mkb: vier checks vóór je schrijft](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
+
+Contentmarketing voor het mkb werkt pas als je meet en bijstuurt. Vier checks: thema's, vormen, ritme en meting, plus wanneer je het zelf doet.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
+
 **Uitleg** 13 dec 2026 5 min
 
 ## [Meer klanten via Google: drie routes, één meetplan](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
@@ -182,11 +190,3 @@ Meer klanten via Google? Vergelijk SEO, Google Ads en je Bedrijfsprofiel, meet w
 Gevonden worden in ChatGPT: een eerlijke afweging. Wanneer het loont voor je mkb-bedrijf, wanneer niet, en waarom losse blogs zelden genoeg zijn.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-wanneer-loont-het/)
-
-**Uitleg** 10 dec 2026 5 min
-
-## [SEO voor mkb: een plan dat past in een volle werkweek](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)
-
-SEO voor mkb zonder eindeloze blogs: een plan per maand, eerlijke verwachtingen en meten op aanvragen in plaats van alleen posities.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-plan-per-maand/)

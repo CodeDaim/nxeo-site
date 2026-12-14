@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 13 dec 2026 5 min *Nieuwste*
+**Uitleg** 14 dec 2026 5 min *Nieuwste*
+
+## [Contentmarketing voor het mkb: vier checks vóór je schrijft](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
+
+Contentmarketing voor het mkb werkt pas als je meet en bijstuurt. Vier checks: thema's, vormen, ritme en meting, plus wanneer je het zelf doet.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
+
+**Uitleg** 13 dec 2026 5 min
 
 ## [Meer klanten via Google: drie routes, één meetplan](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
 
