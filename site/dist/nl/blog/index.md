@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 14 dec 2026 5 min *Nieuwste*
+**Uitleg** 14 dec 2026 6 min *Nieuwste*
+
+## [Lokale SEO: drie misverstanden die je klanten kosten](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)
+
+Lokale SEO is meer dan een Google Bedrijfsprofiel. Drie misverstanden ontkracht, plus een stappenplan met KPI's voor Maps, Local Pack en AI.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)
+
+**Uitleg** 14 dec 2026 5 min
 
 ## [Contentmarketing voor het mkb: vier checks vóór je schrijft](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
 

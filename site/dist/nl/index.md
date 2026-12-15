@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 14 dec 2026 · 6 min
+
+### Lokale SEO: drie misverstanden die je klanten kosten
+
+Lokale SEO is meer dan een Google Bedrijfsprofiel. Drie misverstanden ontkracht, plus een stappenplan met KPI's voor Maps, Local Pack en AI.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)
+
 **Uitleg** · 14 dec 2026 · 5 min
 
 ### Contentmarketing voor het mkb: vier checks vóór je schrijft
@@ -214,14 +222,6 @@ Contentmarketing voor het mkb werkt pas als je meet en bijstuurt. Vier checks: t
 Meer klanten via Google? Vergelijk SEO, Google Ads en je Bedrijfsprofiel, meet wat echt klanten oplevert en werk met een helder 90-dagenplan.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
-
-**Uitleg** · 11 dec 2026 · 5 min
-
-### Gevonden worden in ChatGPT: wanneer loont het echt?
-
-Gevonden worden in ChatGPT: een eerlijke afweging. Wanneer het loont voor je mkb-bedrijf, wanneer niet, en waarom losse blogs zelden genoeg zijn.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-wanneer-loont-het/)
 
 Veelgestelde vragen
 
