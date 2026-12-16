@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 15 dec 2026 · 5 min
+
+### SEO uitbesteden: koop een meetsysteem, geen stapel blogs
+
+SEO uitbesteden loont pas als je partner meet en bijstuurt. Zo vergelijk je offertes, herken je risico's en houd je grip op Google en AI.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/seo-uitbesteden-meetsysteem-geen-blogs/)
+
 **Uitleg** · 14 dec 2026 · 6 min
 
 ### Lokale SEO: drie misverstanden die je klanten kosten
@@ -214,14 +222,6 @@ Lokale SEO is meer dan een Google Bedrijfsprofiel. Drie misverstanden ontkracht,
 Contentmarketing voor het mkb werkt pas als je meet en bijstuurt. Vier checks: thema's, vormen, ritme en meting, plus wanneer je het zelf doet.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
-
-**Uitleg** · 13 dec 2026 · 5 min
-
-### Meer klanten via Google: drie routes, één meetplan
-
-Meer klanten via Google? Vergelijk SEO, Google Ads en je Bedrijfsprofiel, meet wat echt klanten oplevert en werk met een helder 90-dagenplan.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/meer-klanten-via-google-routes-en-meetplan/)
 
 Veelgestelde vragen
 
