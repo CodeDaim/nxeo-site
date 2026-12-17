@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 16 dec 2026 · 5 min
+
+### Genoemd worden in Google AI-overzichten zonder trucjes
+
+Genoemd worden in Google AI-overzichten? Lees wat Google zelf eist, wat niet bewezen werkt en hoe je vermeldingen structureel meet.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
+
 **Uitleg** · 15 dec 2026 · 5 min
 
 ### SEO uitbesteden: koop een meetsysteem, geen stapel blogs
@@ -214,14 +222,6 @@ SEO uitbesteden loont pas als je partner meet en bijstuurt. Zo vergelijk je offe
 Lokale SEO is meer dan een Google Bedrijfsprofiel. Drie misverstanden ontkracht, plus een stappenplan met KPI's voor Maps, Local Pack en AI.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)
-
-**Uitleg** · 14 dec 2026 · 5 min
-
-### Contentmarketing voor het mkb: vier checks vóór je schrijft
-
-Contentmarketing voor het mkb werkt pas als je meet en bijstuurt. Vier checks: thema's, vormen, ritme en meting, plus wanneer je het zelf doet.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
 
 Veelgestelde vragen
 

@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 15 dec 2026 5 min *Nieuwste*
+**Uitleg** 16 dec 2026 5 min *Nieuwste*
+
+## [Genoemd worden in Google AI-overzichten zonder trucjes](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
+
+Genoemd worden in Google AI-overzichten? Lees wat Google zelf eist, wat niet bewezen werkt en hoe je vermeldingen structureel meet.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
+
+**Uitleg** 15 dec 2026 5 min
 
 ## [SEO uitbesteden: koop een meetsysteem, geen stapel blogs](https://nxeo.io/nl/blog/seo-uitbesteden-meetsysteem-geen-blogs/)
 
