@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 17 dec 2026 · 5 min
+
+### Online marketing mkb: zo check je kanaal, meting en AI
+
+Online marketing mkb in 2026: check je kanaalkeuze, je meting en je zichtbaarheid in AI-assistenten. Een praktische controlelijst met valkuilen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
+
 **Uitleg** · 16 dec 2026 · 5 min
 
 ### Genoemd worden in Google AI-overzichten zonder trucjes
@@ -214,14 +222,6 @@ Genoemd worden in Google AI-overzichten? Lees wat Google zelf eist, wat niet bew
 SEO uitbesteden loont pas als je partner meet en bijstuurt. Zo vergelijk je offertes, herken je risico's en houd je grip op Google en AI.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/seo-uitbesteden-meetsysteem-geen-blogs/)
-
-**Uitleg** · 14 dec 2026 · 6 min
-
-### Lokale SEO: drie misverstanden die je klanten kosten
-
-Lokale SEO is meer dan een Google Bedrijfsprofiel. Drie misverstanden ontkracht, plus een stappenplan met KPI's voor Maps, Local Pack en AI.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)
 
 Veelgestelde vragen
 

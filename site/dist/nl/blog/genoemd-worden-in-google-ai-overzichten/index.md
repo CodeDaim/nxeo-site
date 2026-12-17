@@ -97,6 +97,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 17 dec 2026 5 min
+
+## [Online marketing mkb: zo check je kanaal, meting en AI](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
+
+Online marketing mkb in 2026: check je kanaalkeuze, je meting en je zichtbaarheid in AI-assistenten. Een praktische controlelijst met valkuilen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
+
 **Uitleg** 15 dec 2026 5 min
 
 ## [SEO uitbesteden: koop een meetsysteem, geen stapel blogs](https://nxeo.io/nl/blog/seo-uitbesteden-meetsysteem-geen-blogs/)
@@ -112,11 +120,3 @@ SEO uitbesteden loont pas als je partner meet en bijstuurt. Zo vergelijk je offe
 Lokale SEO is meer dan een Google Bedrijfsprofiel. Drie misverstanden ontkracht, plus een stappenplan met KPI's voor Maps, Local Pack en AI.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)
-
-**Uitleg** 14 dec 2026 5 min
-
-## [Contentmarketing voor het mkb: vier checks vóór je schrijft](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)
-
-Contentmarketing voor het mkb werkt pas als je meet en bijstuurt. Vier checks: thema's, vormen, ritme en meting, plus wanneer je het zelf doet.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-controlelijst/)

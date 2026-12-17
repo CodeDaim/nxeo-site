@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 16 dec 2026 5 min *Nieuwste*
+**Uitleg** 17 dec 2026 5 min *Nieuwste*
+
+## [Online marketing mkb: zo check je kanaal, meting en AI](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
+
+Online marketing mkb in 2026: check je kanaalkeuze, je meting en je zichtbaarheid in AI-assistenten. Een praktische controlelijst met valkuilen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
+
+**Uitleg** 16 dec 2026 5 min
 
 ## [Genoemd worden in Google AI-overzichten zonder trucjes](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
 
