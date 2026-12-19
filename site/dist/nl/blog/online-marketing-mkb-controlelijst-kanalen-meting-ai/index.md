@@ -96,6 +96,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 18 dec 2026 4 min
+
+## [Vindbaarheid website verbeteren: vier routes vergeleken](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
+
+Vindbaarheid website verbeteren? Vergelijk vier routes: techniek, content, autoriteit en doorlopend meten. Met per route wanneer hij wel en niet werkt.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
+
 **Uitleg** 16 dec 2026 5 min
 
 ## [Genoemd worden in Google AI-overzichten zonder trucjes](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
@@ -111,11 +119,3 @@ Genoemd worden in Google AI-overzichten? Lees wat Google zelf eist, wat niet bew
 SEO uitbesteden loont pas als je partner meet en bijstuurt. Zo vergelijk je offertes, herken je risico's en houd je grip op Google en AI.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/seo-uitbesteden-meetsysteem-geen-blogs/)
-
-**Uitleg** 14 dec 2026 6 min
-
-## [Lokale SEO: drie misverstanden die je klanten kosten](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)
-
-Lokale SEO is meer dan een Google Bedrijfsprofiel. Drie misverstanden ontkracht, plus een stappenplan met KPI's voor Maps, Local Pack en AI.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/lokale-seo-drie-misverstanden/)

@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 17 dec 2026 5 min *Nieuwste*
+**Uitleg** 18 dec 2026 4 min *Nieuwste*
+
+## [Vindbaarheid website verbeteren: vier routes vergeleken](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
+
+Vindbaarheid website verbeteren? Vergelijk vier routes: techniek, content, autoriteit en doorlopend meten. Met per route wanneer hij wel en niet werkt.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
+
+**Uitleg** 17 dec 2026 5 min
 
 ## [Online marketing mkb: zo check je kanaal, meting en AI](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
 
