@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 18 dec 2026 4 min *Nieuwste*
+**Uitleg** 21 dec 2026 5 min *Nieuwste*
+
+## [SEO of Google Ads? Gebruik advertenties eerst als test](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
+
+SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijvende zichtbaarheid, ook in ChatGPT. Zo kies je op basis van data.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
+
+**Uitleg** 18 dec 2026 4 min
 
 ## [Vindbaarheid website verbeteren: vier routes vergeleken](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
 
