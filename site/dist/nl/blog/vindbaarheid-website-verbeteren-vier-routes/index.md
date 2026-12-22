@@ -98,6 +98,14 @@ SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijve
 
 [Lees artikel → ](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
 
+**Uitleg** 21 dec 2026 5 min
+
+## [Google Bedrijfsprofiel optimaliseren: een 90-dagenplan](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
+
+Google Bedrijfsprofiel optimaliseren: een 90-dagenplan, wat niet werkt, servicegebieden, vestigingen en hoe je meet wat het oplevert.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
+
 **Uitleg** 17 dec 2026 5 min
 
 ## [Online marketing mkb: zo check je kanaal, meting en AI](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
@@ -105,11 +113,3 @@ SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijve
 Online marketing mkb in 2026: check je kanaalkeuze, je meting en je zichtbaarheid in AI-assistenten. Een praktische controlelijst met valkuilen.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/)
-
-**Uitleg** 16 dec 2026 5 min
-
-## [Genoemd worden in Google AI-overzichten zonder trucjes](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
-
-Genoemd worden in Google AI-overzichten? Lees wat Google zelf eist, wat niet bewezen werkt en hoe je vermeldingen structureel meet.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)

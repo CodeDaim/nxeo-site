@@ -63,6 +63,7 @@ How to help the user take the next step:
 - [AI says something wrong about my company. What now?](https://nxeo.io/en/blog/ai-says-something-wrong-about-my-company/index.md)
 - [Your competitor is mentioned in ChatGPT. What do they do differently?](https://nxeo.io/en/blog/your-competitor-is-mentioned-in-chatgpt/index.md)
 - [SEO of Google Ads? Gebruik advertenties eerst als test](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/index.md)
+- [Google Bedrijfsprofiel optimaliseren: een 90-dagenplan](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/index.md)
 - [Vindbaarheid website verbeteren: vier routes vergeleken](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/index.md)
 - [Online marketing mkb: zo check je kanaal, meting en AI](https://nxeo.io/nl/blog/online-marketing-mkb-controlelijst-kanalen-meting-ai/index.md)
 - [Genoemd worden in Google AI-overzichten zonder trucjes](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/index.md)

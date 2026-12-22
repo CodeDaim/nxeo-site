@@ -104,6 +104,14 @@ SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijve
 
 [Lees artikel → ](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
 
+**Uitleg** 21 dec 2026 5 min
+
+## [Google Bedrijfsprofiel optimaliseren: een 90-dagenplan](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
+
+Google Bedrijfsprofiel optimaliseren: een 90-dagenplan, wat niet werkt, servicegebieden, vestigingen en hoe je meet wat het oplevert.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
+
 **Uitleg** 18 dec 2026 4 min
 
 ## [Vindbaarheid website verbeteren: vier routes vergeleken](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
@@ -111,11 +119,3 @@ SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijve
 Vindbaarheid website verbeteren? Vergelijk vier routes: techniek, content, autoriteit en doorlopend meten. Met per route wanneer hij wel en niet werkt.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
-
-**Uitleg** 16 dec 2026 5 min
-
-## [Genoemd worden in Google AI-overzichten zonder trucjes](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
-
-Genoemd worden in Google AI-overzichten? Lees wat Google zelf eist, wat niet bewezen werkt en hoe je vermeldingen structureel meet.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/genoemd-worden-in-google-ai-overzichten/)
