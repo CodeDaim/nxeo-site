@@ -167,6 +167,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 22 dec 2026 5 min
+
+## [SEO voor mkb in lagen: van techniek tot AI-antwoorden](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
+
+SEO voor mkb in lagen: techniek, zoekintentie, meten op aanvragen en zichtbaarheid in AI-antwoorden. Wat je zelf doet en wanneer je hulp nodig hebt.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
+
 **Uitleg** 21 dec 2026 5 min
 
 ## [SEO of Google Ads? Gebruik advertenties eerst als test](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
@@ -182,11 +190,3 @@ SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijve
 Google Bedrijfsprofiel optimaliseren: een 90-dagenplan, wat niet werkt, servicegebieden, vestigingen en hoe je meet wat het oplevert.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
-
-**Uitleg** 18 dec 2026 4 min
-
-## [Vindbaarheid website verbeteren: vier routes vergeleken](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)
-
-Vindbaarheid website verbeteren? Vergelijk vier routes: techniek, content, autoriteit en doorlopend meten. Met per route wanneer hij wel en niet werkt.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-vier-routes/)

@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 21 dec 2026 5 min *Nieuwste*
+**Uitleg** 22 dec 2026 5 min *Nieuwste*
+
+## [SEO voor mkb in lagen: van techniek tot AI-antwoorden](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
+
+SEO voor mkb in lagen: techniek, zoekintentie, meten op aanvragen en zichtbaarheid in AI-antwoorden. Wat je zelf doet en wanneer je hulp nodig hebt.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
+
+**Uitleg** 21 dec 2026 5 min
 
 ## [SEO of Google Ads? Gebruik advertenties eerst als test](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
 
