@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 23 dec 2026 · 4 min
+
+### AI presence monitoring: wanneer loont het en wanneer niet?
+
+Wat meet ai presence monitoring, welke KPI's tellen en waar zitten de beperkingen? Een eerlijke afweging voor mkb-ondernemers in 2026.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)
+
 **Uitleg** · 22 dec 2026 · 5 min
 
 ### SEO voor mkb in lagen: van techniek tot AI-antwoorden
@@ -214,14 +222,6 @@ SEO voor mkb in lagen: techniek, zoekintentie, meten op aanvragen en zichtbaarhe
 SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijvende zichtbaarheid, ook in ChatGPT. Zo kies je op basis van data.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
-
-**Uitleg** · 21 dec 2026 · 5 min
-
-### Google Bedrijfsprofiel optimaliseren: een 90-dagenplan
-
-Google Bedrijfsprofiel optimaliseren: een 90-dagenplan, wat niet werkt, servicegebieden, vestigingen en hoe je meet wat het oplevert.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
 
 Veelgestelde vragen
 

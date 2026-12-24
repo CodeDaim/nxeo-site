@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 22 dec 2026 5 min *Nieuwste*
+**Uitleg** 23 dec 2026 4 min *Nieuwste*
+
+## [AI presence monitoring: wanneer loont het en wanneer niet?](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)
+
+Wat meet ai presence monitoring, welke KPI's tellen en waar zitten de beperkingen? Een eerlijke afweging voor mkb-ondernemers in 2026.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)
+
+**Uitleg** 22 dec 2026 5 min
 
 ## [SEO voor mkb in lagen: van techniek tot AI-antwoorden](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
 
