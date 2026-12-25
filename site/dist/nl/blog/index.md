@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 23 dec 2026 4 min *Nieuwste*
+**Uitleg** 24 dec 2026 5 min *Nieuwste*
+
+## [Gevonden worden in ChatGPT: techniek, bronnen en meting](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
+
+Gevonden worden in ChatGPT vraagt meer dan blogs: open je site voor OAI-SearchBot, schrijf citeerbaar en meet met vaste testvragen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
+
+**Uitleg** 23 dec 2026 4 min
 
 ## [AI presence monitoring: wanneer loont het en wanneer niet?](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)
 

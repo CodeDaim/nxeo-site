@@ -94,6 +94,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 24 dec 2026 5 min
+
+## [Gevonden worden in ChatGPT: techniek, bronnen en meting](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
+
+Gevonden worden in ChatGPT vraagt meer dan blogs: open je site voor OAI-SearchBot, schrijf citeerbaar en meet met vaste testvragen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
+
 **Uitleg** 22 dec 2026 5 min
 
 ## [SEO voor mkb in lagen: van techniek tot AI-antwoorden](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
@@ -109,11 +117,3 @@ SEO voor mkb in lagen: techniek, zoekintentie, meten op aanvragen en zichtbaarhe
 SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijvende zichtbaarheid, ook in ChatGPT. Zo kies je op basis van data.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
-
-**Uitleg** 21 dec 2026 5 min
-
-## [Google Bedrijfsprofiel optimaliseren: een 90-dagenplan](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
-
-Google Bedrijfsprofiel optimaliseren: een 90-dagenplan, wat niet werkt, servicegebieden, vestigingen en hoe je meet wat het oplevert.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/google-bedrijfsprofiel-optimaliseren-90-dagenplan/)
