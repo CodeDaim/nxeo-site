@@ -46,7 +46,7 @@ AI-antwoorden zijn variabel. Stel dezelfde vraag twee keer en je krijgt soms een
 
 Eén screenshot bewijst dus niets, positief noch negatief. Bruikbare AI presence monitoring vraagt om veel prompts, herhaalde metingen en trends over weken.
 
-Het tweede bezwaar weegt zwaarder: een dashboard verandert niets. Een tool vertelt je dat je ontbreekt, niet waarom en niet wat je moet doen. Wij zien regelmatig bedrijven die maandenlang een rapport ontvangen zonder dat er één pagina wordt aangepast.
+Het tweede bezwaar weegt zwaarder: een dashboard verandert niets. Een tool vertelt je dat je ontbreekt, niet waarom en niet wat je moet doen. Een rapport dat maandenlang binnenkomt zonder dat er één pagina wordt aangepast, levert niets op.
 
 ## Hoe zorg ik ervoor dat AI-systemen mijn bedrijf vaker aanbevelen en mijn website citeren?
 

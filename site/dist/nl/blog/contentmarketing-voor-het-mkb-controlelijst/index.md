@@ -16,7 +16,7 @@ Contentmarketing voor het mkb werkt, maar alleen als je het behandelt als een sy
 
 Misschien ontdekte je het zelf. Je typt een vraag uit je eigen markt in ChatGPT, bijvoorbeeld welke makelaar of tandarts in jouw regio een aanrader is, en je bedrijf staat er niet tussen. Je concurrent wel. Dan volgt de logische gedachte: dan schrijf ik toch gewoon wat blogs, desnoods met ChatGPT zelf?
 
-Dat kan, en soms is het een prima begin. Maar wij zien vaak dat contentmarketing voor het mkb op hetzelfde punt strandt: maanden publiceren zonder te weten of het iets verandert. Daarom deze controlelijst met vier onderdelen om te checken voordat je nog één artikel schrijft.
+Dat kan, en soms is het een prima begin. Maar contentmarketing voor het mkb kan op hetzelfde punt stranden: maanden publiceren zonder te weten of het iets verandert. Daarom deze controlelijst met vier onderdelen om te checken voordat je nog één artikel schrijft.
 
 **Contentmarketing** is het plannen, produceren, distribueren en meten van waardevolle content om bedrijfsdoelen te bereiken, zoals meer aanvragen of een sterkere positie in zoekresultaten. Bij contentmarketing voor het mkb komt daar een beperking bij: weinig tijd, dus elke tekst moet een duidelijke taak hebben.
 
@@ -28,7 +28,7 @@ Begin met drie tot vijf contentpijlers: vaste thema's waarin jij deskundig bent 
 
 Een aannemer kiest bijvoorbeeld pijlers als vergunningen, planning en materiaalkeuze. Een B2B-dienstverlener met een lange aankoopcyclus kiest eerder thema's die het interne gesprek bij de klant voeden: risico's, vergelijkingen en implementatie.
 
-**Valkuil:** thema's kiezen op basis van wat jij interessant vindt. Wij zien vaak dat bedrijfsnieuws en vakjargon de overhand krijgen, terwijl de klant iets veel simpelers wil weten. Vraag je bij elk thema af: zou een klant dit letterlijk in Google of ChatGPT typen?
+**Valkuil:** thema's kiezen op basis van wat jij interessant vindt. Bedrijfsnieuws en vakjargon kunnen dan de overhand krijgen, terwijl de klant iets veel simpelers wil weten. Vraag je bij elk thema af: zou een klant dit letterlijk in Google of ChatGPT typen?
 
 ## Check 2: contentvormen die verkoopvragen beantwoorden
 

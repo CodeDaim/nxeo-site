@@ -50,7 +50,7 @@ Plaats elke één à twee weken een post en voeg maandelijks nieuwe foto's toe, 
 
 Vraag om een review op het moment dat de klant tevreden is, met een directe link naar je reviewformulier, en reageer op elke review binnen enkele dagen. Google adviseert te reageren, omdat het laat zien dat je klantfeedback waardeert en je kan helpen opvallen. Dat geldt ook voor kritische reviews.
 
-Wij zien vaak dat bedrijven met veel tevreden klanten toch weinig reviews hebben, simpelweg omdat niemand erom vraagt. Bouw het verzoek in je vaste proces in:
+Weinig reviews hoeft niet te betekenen dat klanten ontevreden zijn; misschien vraagt simpelweg niemand erom. Bouw het verzoek in je vaste proces in:
 
 - na oplevering van een klus;
 - na afloop van een afspraak;

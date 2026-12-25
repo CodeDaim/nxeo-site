@@ -32,7 +32,7 @@ Dat hangt af van je markt, de omvang van je website, de concurrentie en hoeveel 
 
 Een standaardpakket bevat meestal vier onderdelen: technische optimalisatie (laadsnelheid, indexering, structuur), zoekwoordonderzoek, content en linkbuilding. Let vooral op wat er níet in staat. Wie bepaalt welke pagina's worden aangepast, hoe vaak wordt er gemeten, en wordt je zichtbaarheid in AI-antwoorden überhaupt bijgehouden?
 
-Vraag daarnaast ook naar eigenaarschap. Staan de content, de toegang tot Google Search Console en je analytics op jouw naam? Wij zien regelmatig dat ondernemers na afloop van een contract niet meer bij hun eigen data kunnen. Dat hoort niet.
+Vraag daarnaast ook naar eigenaarschap. Staan de content, de toegang tot Google Search Console en je analytics op jouw naam? Anders kan het gebeuren dat je na afloop van een contract niet meer bij je eigen data kunt. Dat hoort niet.
 
 ## Hoe kies ik een betrouwbaar SEO-bureau of een goede SEO-freelancer?
 

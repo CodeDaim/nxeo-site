@@ -35,7 +35,7 @@ AI-assistenten stellen hun antwoord samen uit je website, reviews, vakportalen e
 
 Stel: je runt een makelaarskantoor met zes mensen. Klanten zijn tevreden en de reviews zijn goed. Toch noemt ChatGPT bij de vraag "goede makelaar in [jouw stad]" drie andere kantoren, en jou niet.
 
-De oorzaak is herkenbaar. De website is vijf jaar oud, de dienstenpagina's zeggen allemaal ongeveer hetzelfde en het Google Bedrijfsprofiel is sinds de lancering niet bijgewerkt. Wij zien dit patroon net zo goed bij tandartsen, aannemers en accountants.
+De oorzaak is herkenbaar. De website is vijf jaar oud, de dienstenpagina's zeggen allemaal ongeveer hetzelfde en het Google Bedrijfsprofiel is sinds de lancering niet bijgewerkt. Hetzelfde patroon kan net zo goed spelen bij tandartsen, aannemers en accountants.
 
 De gebruikelijke reactie is een stapel blogs, vaak door ChatGPT zelf geschreven. Na een paar maanden volgt de conclusie dat SEO niet werkt. Maar het probleem was nooit een tekort aan tekst. Wat wel werkt voor deze makelaar:
 
