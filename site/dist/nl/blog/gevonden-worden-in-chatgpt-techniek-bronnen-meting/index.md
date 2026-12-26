@@ -108,6 +108,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 25 dec 2026 5 min
+
+## [AI zichtbaarheid verbeteren: als ChatGPT je niet noemt](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
+
+AI zichtbaarheid verbeteren? Zo zorg je dat ChatGPT, Gemini en Google je bedrijf noemen, en zo meet je per platform of het werkt.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
+
 **Uitleg** 23 dec 2026 4 min
 
 ## [AI presence monitoring: wanneer loont het en wanneer niet?](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)
@@ -123,11 +131,3 @@ Wat meet ai presence monitoring, welke KPI's tellen en waar zitten de beperkinge
 SEO voor mkb in lagen: techniek, zoekintentie, meten op aanvragen en zichtbaarheid in AI-antwoorden. Wat je zelf doet en wanneer je hulp nodig hebt.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
-
-**Uitleg** 21 dec 2026 5 min
-
-## [SEO of Google Ads? Gebruik advertenties eerst als test](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)
-
-SEO of Google Ads? Gebruik advertenties als proeftuin en bouw met SEO aan blijvende zichtbaarheid, ook in ChatGPT. Zo kies je op basis van data.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/seo-of-google-ads-advertenties-als-test/)

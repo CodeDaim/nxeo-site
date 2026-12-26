@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 25 dec 2026 · 5 min
+
+### AI zichtbaarheid verbeteren: als ChatGPT je niet noemt
+
+AI zichtbaarheid verbeteren? Zo zorg je dat ChatGPT, Gemini en Google je bedrijf noemen, en zo meet je per platform of het werkt.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
+
 **Uitleg** · 24 dec 2026 · 5 min
 
 ### Gevonden worden in ChatGPT: techniek, bronnen en meting
@@ -214,14 +222,6 @@ Gevonden worden in ChatGPT vraagt meer dan blogs: open je site voor OAI-SearchBo
 Wat meet ai presence monitoring, welke KPI's tellen en waar zitten de beperkingen? Een eerlijke afweging voor mkb-ondernemers in 2026.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)
-
-**Uitleg** · 22 dec 2026 · 5 min
-
-### SEO voor mkb in lagen: van techniek tot AI-antwoorden
-
-SEO voor mkb in lagen: techniek, zoekintentie, meten op aanvragen en zichtbaarheid in AI-antwoorden. Wat je zelf doet en wanneer je hulp nodig hebt.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
 
 Veelgestelde vragen
 
