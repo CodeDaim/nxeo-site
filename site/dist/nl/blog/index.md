@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 25 dec 2026 5 min *Nieuwste*
+**Uitleg** 28 dec 2026 5 min *Nieuwste*
+
+## [Checklist: vindbaarheid website verbeteren op volgorde](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
+
+Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, zoekwoorden, structuur, lokale signalen en meten in Search Console.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
+
+**Uitleg** 25 dec 2026 5 min
 
 ## [AI zichtbaarheid verbeteren: als ChatGPT je niet noemt](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
 

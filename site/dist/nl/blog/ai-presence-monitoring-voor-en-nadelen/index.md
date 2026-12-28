@@ -94,6 +94,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 28 dec 2026 5 min
+
+## [Checklist: vindbaarheid website verbeteren op volgorde](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
+
+Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, zoekwoorden, structuur, lokale signalen en meten in Search Console.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
+
 **Uitleg** 25 dec 2026 5 min
 
 ## [AI zichtbaarheid verbeteren: als ChatGPT je niet noemt](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
@@ -109,11 +117,3 @@ AI zichtbaarheid verbeteren? Zo zorg je dat ChatGPT, Gemini en Google je bedrijf
 Gevonden worden in ChatGPT vraagt meer dan blogs: open je site voor OAI-SearchBot, schrijf citeerbaar en meet met vaste testvragen.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
-
-**Uitleg** 22 dec 2026 5 min
-
-## [SEO voor mkb in lagen: van techniek tot AI-antwoorden](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
-
-SEO voor mkb in lagen: techniek, zoekintentie, meten op aanvragen en zichtbaarheid in AI-antwoorden. Wat je zelf doet en wanneer je hulp nodig hebt.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/seo-voor-mkb-lagen-techniek-ai-antwoorden/)
