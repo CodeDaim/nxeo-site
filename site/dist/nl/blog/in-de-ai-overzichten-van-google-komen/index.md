@@ -175,6 +175,14 @@ Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, z
 
 [Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
 
+**Uitleg** 28 dec 2026 5 min
+
+## [Is een korte contentcyclus beter dan maandplanning?](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
+
+Is een korte contentcyclus beter dan maandplanning? Ja, voor de meeste mkb-bedrijven. Zo richt je een ritme van twee weken in en meet je het effect.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
+
 **Uitleg** 25 dec 2026 5 min
 
 ## [AI zichtbaarheid verbeteren: als ChatGPT je niet noemt](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
@@ -182,11 +190,3 @@ Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, z
 AI zichtbaarheid verbeteren? Zo zorg je dat ChatGPT, Gemini en Google je bedrijf noemen, en zo meet je per platform of het werkt.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
-
-**Uitleg** 24 dec 2026 5 min
-
-## [Gevonden worden in ChatGPT: techniek, bronnen en meting](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
-
-Gevonden worden in ChatGPT vraagt meer dan blogs: open je site voor OAI-SearchBot, schrijf citeerbaar en meet met vaste testvragen.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)

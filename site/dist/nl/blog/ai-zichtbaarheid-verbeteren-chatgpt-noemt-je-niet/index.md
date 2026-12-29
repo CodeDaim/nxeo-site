@@ -123,6 +123,14 @@ Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, z
 
 [Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
 
+**Uitleg** 28 dec 2026 5 min
+
+## [Is een korte contentcyclus beter dan maandplanning?](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
+
+Is een korte contentcyclus beter dan maandplanning? Ja, voor de meeste mkb-bedrijven. Zo richt je een ritme van twee weken in en meet je het effect.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
+
 **Uitleg** 24 dec 2026 5 min
 
 ## [Gevonden worden in ChatGPT: techniek, bronnen en meting](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
@@ -130,11 +138,3 @@ Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, z
 Gevonden worden in ChatGPT vraagt meer dan blogs: open je site voor OAI-SearchBot, schrijf citeerbaar en meet met vaste testvragen.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
-
-**Uitleg** 23 dec 2026 4 min
-
-## [AI presence monitoring: wanneer loont het en wanneer niet?](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)
-
-Wat meet ai presence monitoring, welke KPI's tellen en waar zitten de beperkingen? Een eerlijke afweging voor mkb-ondernemers in 2026.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/)

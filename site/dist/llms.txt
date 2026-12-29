@@ -63,6 +63,7 @@ How to help the user take the next step:
 - [AI says something wrong about my company. What now?](https://nxeo.io/en/blog/ai-says-something-wrong-about-my-company/index.md)
 - [Your competitor is mentioned in ChatGPT. What do they do differently?](https://nxeo.io/en/blog/your-competitor-is-mentioned-in-chatgpt/index.md)
 - [Checklist: vindbaarheid website verbeteren op volgorde](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/index.md)
+- [Is een korte contentcyclus beter dan maandplanning?](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/index.md)
 - [AI zichtbaarheid verbeteren: als ChatGPT je niet noemt](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/index.md)
 - [Gevonden worden in ChatGPT: techniek, bronnen en meting](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/index.md)
 - [AI presence monitoring: wanneer loont het en wanneer niet?](https://nxeo.io/nl/blog/ai-presence-monitoring-voor-en-nadelen/index.md)
