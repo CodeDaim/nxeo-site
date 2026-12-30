@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 29 dec 2026 · 5 min
+
+### Contentmarketing voor het mkb: vier aanpakken vergeleken
+
+Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot meten en bijsturen. Ontdek welke past bij jouw tijd en doelen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
+
 **Uitleg** · 28 dec 2026 · 5 min
 
 ### Checklist: vindbaarheid website verbeteren op volgorde
@@ -214,14 +222,6 @@ Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, z
 Is een korte contentcyclus beter dan maandplanning? Ja, voor de meeste mkb-bedrijven. Zo richt je een ritme van twee weken in en meet je het effect.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
-
-**Uitleg** · 25 dec 2026 · 5 min
-
-### AI zichtbaarheid verbeteren: als ChatGPT je niet noemt
-
-AI zichtbaarheid verbeteren? Zo zorg je dat ChatGPT, Gemini en Google je bedrijf noemen, en zo meet je per platform of het werkt.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
 
 Veelgestelde vragen
 

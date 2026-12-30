@@ -103,6 +103,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 29 dec 2026 5 min
+
+## [Contentmarketing voor het mkb: vier aanpakken vergeleken](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
+
+Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot meten en bijsturen. Ontdek welke past bij jouw tijd en doelen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
+
 **Uitleg** 28 dec 2026 5 min
 
 ## [Checklist: vindbaarheid website verbeteren op volgorde](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
@@ -118,11 +126,3 @@ Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, z
 AI zichtbaarheid verbeteren? Zo zorg je dat ChatGPT, Gemini en Google je bedrijf noemen, en zo meet je per platform of het werkt.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
-
-**Uitleg** 24 dec 2026 5 min
-
-## [Gevonden worden in ChatGPT: techniek, bronnen en meting](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)
-
-Gevonden worden in ChatGPT vraagt meer dan blogs: open je site voor OAI-SearchBot, schrijf citeerbaar en meet met vaste testvragen.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/gevonden-worden-in-chatgpt-techniek-bronnen-meting/)

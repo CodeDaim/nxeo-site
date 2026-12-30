@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 28 dec 2026 5 min *Nieuwste*
+**Uitleg** 29 dec 2026 5 min *Nieuwste*
+
+## [Contentmarketing voor het mkb: vier aanpakken vergeleken](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
+
+Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot meten en bijsturen. Ontdek welke past bij jouw tijd en doelen.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
+
+**Uitleg** 28 dec 2026 5 min
 
 ## [Checklist: vindbaarheid website verbeteren op volgorde](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
 
