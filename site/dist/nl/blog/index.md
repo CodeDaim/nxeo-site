@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 29 dec 2026 5 min *Nieuwste*
+**Uitleg** 30 dec 2026 5 min *Nieuwste*
+
+## [Digitale zichtbaarheid meten en verbeteren in vijf stappen](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
+
+Digitale zichtbaarheid meten en verbeteren in Google, AI-assistenten en LinkedIn: een stappenplan van nulmeting tot hermeting, met valkuilen per fase.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
+
+**Uitleg** 29 dec 2026 5 min
 
 ## [Contentmarketing voor het mkb: vier aanpakken vergeleken](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
 

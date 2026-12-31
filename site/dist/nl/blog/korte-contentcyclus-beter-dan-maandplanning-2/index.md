@@ -103,6 +103,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 30 dec 2026 5 min
+
+## [Digitale zichtbaarheid meten en verbeteren in vijf stappen](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
+
+Digitale zichtbaarheid meten en verbeteren in Google, AI-assistenten en LinkedIn: een stappenplan van nulmeting tot hermeting, met valkuilen per fase.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
+
 **Uitleg** 29 dec 2026 5 min
 
 ## [Contentmarketing voor het mkb: vier aanpakken vergeleken](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
@@ -118,11 +126,3 @@ Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot 
 Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, zoekwoorden, structuur, lokale signalen en meten in Search Console.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
-
-**Uitleg** 25 dec 2026 5 min
-
-## [AI zichtbaarheid verbeteren: als ChatGPT je niet noemt](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)
-
-AI zichtbaarheid verbeteren? Zo zorg je dat ChatGPT, Gemini en Google je bedrijf noemen, en zo meet je per platform of het werkt.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/ai-zichtbaarheid-verbeteren-chatgpt-noemt-je-niet/)

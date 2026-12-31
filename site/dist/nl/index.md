@@ -199,6 +199,14 @@ Blog
 
 [Alle artikelen](https://nxeo.io/nl/blog/)
 
+**Uitleg** · 30 dec 2026 · 5 min
+
+### Digitale zichtbaarheid meten en verbeteren in vijf stappen
+
+Digitale zichtbaarheid meten en verbeteren in Google, AI-assistenten en LinkedIn: een stappenplan van nulmeting tot hermeting, met valkuilen per fase.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
+
 **Uitleg** · 29 dec 2026 · 5 min
 
 ### Contentmarketing voor het mkb: vier aanpakken vergeleken
@@ -214,14 +222,6 @@ Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot 
 Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, zoekwoorden, structuur, lokale signalen en meten in Search Console.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
-
-**Uitleg** · 28 dec 2026 · 5 min
-
-### Is een korte contentcyclus beter dan maandplanning?
-
-Is een korte contentcyclus beter dan maandplanning? Ja, voor de meeste mkb-bedrijven. Zo richt je een ritme van twee weken in en meet je het effect.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
 
 Veelgestelde vragen
 
