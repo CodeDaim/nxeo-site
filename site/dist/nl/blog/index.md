@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 30 dec 2026 5 min *Nieuwste*
+**Uitleg** 31 dec 2026 4 min *Nieuwste*
+
+## [Search engine presence management: van gemist naar genoemd](https://nxeo.io/nl/blog/search-engine-presence-management-2/)
+
+Search engine presence management stuurt hoe Google, AI-assistenten en gidsen je bedrijf tonen. Zo pak je het aan en meet je het resultaat.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/search-engine-presence-management-2/)
+
+**Uitleg** 30 dec 2026 5 min
 
 ## [Digitale zichtbaarheid meten en verbeteren in vijf stappen](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
 

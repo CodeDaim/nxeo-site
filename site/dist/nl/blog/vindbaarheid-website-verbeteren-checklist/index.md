@@ -104,6 +104,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 31 dec 2026 4 min
+
+## [Search engine presence management: van gemist naar genoemd](https://nxeo.io/nl/blog/search-engine-presence-management-2/)
+
+Search engine presence management stuurt hoe Google, AI-assistenten en gidsen je bedrijf tonen. Zo pak je het aan en meet je het resultaat.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/search-engine-presence-management-2/)
+
 **Uitleg** 30 dec 2026 5 min
 
 ## [Digitale zichtbaarheid meten en verbeteren in vijf stappen](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
@@ -119,11 +127,3 @@ Digitale zichtbaarheid meten en verbeteren in Google, AI-assistenten en LinkedIn
 Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot meten en bijsturen. Ontdek welke past bij jouw tijd en doelen.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
-
-**Uitleg** 28 dec 2026 5 min
-
-## [Is een korte contentcyclus beter dan maandplanning?](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
-
-Is een korte contentcyclus beter dan maandplanning? Ja, voor de meeste mkb-bedrijven. Zo richt je een ritme van twee weken in en meet je het effect.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/korte-contentcyclus-beter-dan-maandplanning-2/)
