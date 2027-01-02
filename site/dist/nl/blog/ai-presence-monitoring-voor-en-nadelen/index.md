@@ -94,6 +94,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 1 jan 2027 5 min
+
+## [Meer klanten via Google: vier checks vóór je gaat bloggen](https://nxeo.io/nl/blog/meer-klanten-via-google-checklist-mkb/)
+
+Meer klanten via Google? Check je kanalen, Bedrijfsprofiel, conversiemeting en budget. Met valkuilen en een 90-dagenplan voor het mkb.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/meer-klanten-via-google-checklist-mkb/)
+
 **Uitleg** 31 dec 2026 4 min
 
 ## [Search engine presence management: van gemist naar genoemd](https://nxeo.io/nl/blog/search-engine-presence-management-2/)
@@ -109,11 +117,3 @@ Search engine presence management stuurt hoe Google, AI-assistenten en gidsen je
 Digitale zichtbaarheid meten en verbeteren in Google, AI-assistenten en LinkedIn: een stappenplan van nulmeting tot hermeting, met valkuilen per fase.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
-
-**Uitleg** 29 dec 2026 5 min
-
-## [Contentmarketing voor het mkb: vier aanpakken vergeleken](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
-
-Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot meten en bijsturen. Ontdek welke past bij jouw tijd en doelen.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)

@@ -8,7 +8,15 @@ Source: https://nxeo.io/nl/blog/
 
 Wat werkt, wat niet, en wat het voor jouw bedrijf betekent. Geschreven voor ondernemers, zonder vakjargon.
 
-**Uitleg** 31 dec 2026 4 min *Nieuwste*
+**Uitleg** 1 jan 2027 5 min *Nieuwste*
+
+## [Meer klanten via Google: vier checks vóór je gaat bloggen](https://nxeo.io/nl/blog/meer-klanten-via-google-checklist-mkb/)
+
+Meer klanten via Google? Check je kanalen, Bedrijfsprofiel, conversiemeting en budget. Met valkuilen en een 90-dagenplan voor het mkb.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/meer-klanten-via-google-checklist-mkb/)
+
+**Uitleg** 31 dec 2026 4 min
 
 ## [Search engine presence management: van gemist naar genoemd](https://nxeo.io/nl/blog/search-engine-presence-management-2/)
 

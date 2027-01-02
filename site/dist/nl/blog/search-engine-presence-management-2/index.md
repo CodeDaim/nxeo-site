@@ -77,6 +77,14 @@ Vul je website in. Binnen 48 uur heb je het rapport in je mail, gratis.
 
 ## Lees ook
 
+**Uitleg** 1 jan 2027 5 min
+
+## [Meer klanten via Google: vier checks vóór je gaat bloggen](https://nxeo.io/nl/blog/meer-klanten-via-google-checklist-mkb/)
+
+Meer klanten via Google? Check je kanalen, Bedrijfsprofiel, conversiemeting en budget. Met valkuilen en een 90-dagenplan voor het mkb.
+
+[Lees artikel → ](https://nxeo.io/nl/blog/meer-klanten-via-google-checklist-mkb/)
+
 **Uitleg** 30 dec 2026 5 min
 
 ## [Digitale zichtbaarheid meten en verbeteren in vijf stappen](https://nxeo.io/nl/blog/digitale-zichtbaarheid-meten-en-verbeteren-stappenplan/)
@@ -92,11 +100,3 @@ Digitale zichtbaarheid meten en verbeteren in Google, AI-assistenten en LinkedIn
 Contentmarketing voor het mkb: vier aanpakken naast elkaar, van losse blogs tot meten en bijsturen. Ontdek welke past bij jouw tijd en doelen.
 
 [Lees artikel → ](https://nxeo.io/nl/blog/contentmarketing-voor-het-mkb-vier-aanpakken/)
-
-**Uitleg** 28 dec 2026 5 min
-
-## [Checklist: vindbaarheid website verbeteren op volgorde](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
-
-Vindbaarheid website verbeteren? Werk deze checklist op volgorde af: techniek, zoekwoorden, structuur, lokale signalen en meten in Search Console.
-
-[Lees artikel → ](https://nxeo.io/nl/blog/vindbaarheid-website-verbeteren-checklist/)
